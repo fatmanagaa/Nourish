@@ -1,5 +1,5 @@
-import 'package:opennutritracker/features/fasting/data/data_source/fasting_data_source.dart';
-import 'package:opennutritracker/features/fasting/domain/entity/fasting_session_entity.dart';
+import 'package:nourish/features/fasting/data/data_source/fasting_data_source.dart';
+import 'package:nourish/features/fasting/domain/entity/fasting_session_entity.dart';
 
 class FastingRepository {
   final FastingDataSource _dataSource;

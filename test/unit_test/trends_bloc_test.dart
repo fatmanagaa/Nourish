@@ -1,20 +1,20 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/entity/tracked_day_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_pal_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_weight_goal_entity.dart';
-import 'package:opennutritracker/core/domain/entity/water_intake_entity.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_user_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_water_intake_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_weight_log_usecase.dart';
-import 'package:opennutritracker/features/trends/presentation/bloc/trends_bloc.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/tracked_day_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/domain/entity/user_pal_entity.dart';
+import 'package:nourish/core/domain/entity/user_weight_goal_entity.dart';
+import 'package:nourish/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_tracked_day_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_water_intake_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_weight_log_usecase.dart';
+import 'package:nourish/features/trends/presentation/bloc/trends_bloc.dart';
 
 /// Records the (start, end) ranges it is asked for so the bloc's date-window
 /// arithmetic can be asserted, and returns a canned list. The bloc calls this

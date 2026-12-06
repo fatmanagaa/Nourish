@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/data/repository/favourite_meal_repository.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/favourite_toggle_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/repository/favourite_meal_repository.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/favourite_toggle_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The ☆ that adds [meal] to the Favourites list or takes it off (#1307).
 /// Starring does not log anything.

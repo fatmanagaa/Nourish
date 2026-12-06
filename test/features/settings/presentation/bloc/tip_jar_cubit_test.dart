@@ -5,9 +5,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:in_app_purchase_android/billing_client_wrappers.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
-import 'package:opennutritracker/features/settings/data/tip_store.dart';
-import 'package:opennutritracker/features/settings/domain/entity/tip_entity.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/tip_jar_cubit.dart';
+import 'package:nourish/features/settings/data/tip_store.dart';
+import 'package:nourish/features/settings/domain/entity/tip_entity.dart';
+import 'package:nourish/features/settings/presentation/bloc/tip_jar_cubit.dart';
 
 import '../../../../helpers/fake_tip_store.dart';
 

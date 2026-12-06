@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/retry_util.dart';
+import 'package:nourish/core/utils/retry_util.dart';
 
 class _BoomError implements Exception {
   final String message;

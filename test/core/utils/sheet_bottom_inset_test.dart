@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/sheet_bottom_inset.dart';
+import 'package:nourish/core/utils/sheet_bottom_inset.dart';
 
 void main() {
   Future<double> insetFor(

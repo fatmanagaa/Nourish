@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/app_locale_sync.dart';
+import 'package:nourish/core/utils/app_locale_sync.dart';
 
 // #626: the app gained a second front door to its language setting when
 // android:localeConfig started surfacing Android's own per-app picker. These

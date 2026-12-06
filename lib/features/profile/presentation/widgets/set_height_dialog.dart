@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:horizontal_picker/horizontal_picker.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_picker_bounds.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/feet_inches_input.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_picker_bounds.dart';
+import 'package:nourish/features/profile/presentation/widgets/feet_inches_input.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class SetHeightDialog extends StatefulWidget {
   /// The user's current height in centimetres. All display and input are

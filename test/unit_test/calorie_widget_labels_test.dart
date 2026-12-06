@@ -1,10 +1,10 @@
 import 'dart:ui' show Locale;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_labels.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_snapshot.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_labels.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_snapshot.dart';
+import 'package:nourish/generated/l10n.dart';
 
 void main() {
   final snapshot = CalorieWidgetSnapshot.fromHome(

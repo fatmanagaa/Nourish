@@ -1,14 +1,14 @@
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/data_source/remote_search_cache_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/custom_meal_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/recipe_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_intake_usecase.dart';
-import 'package:opennutritracker/features/add_meal/data/repository/products_repository.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/meal_detail/util/hydrate_off_meal.dart';
+import 'package:nourish/core/data/data_source/remote_search_cache_data_source.dart';
+import 'package:nourish/core/data/data_source/custom_meal_data_source.dart';
+import 'package:nourish/core/data/data_source/recipe_data_source.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_intake_usecase.dart';
+import 'package:nourish/features/add_meal/data/repository/products_repository.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/meal_detail/util/hydrate_off_meal.dart';
 
 /// Output of a product/food search. [meals] is the deduplicated list shown
 /// to the user (custom-meal matches first, then remote results).

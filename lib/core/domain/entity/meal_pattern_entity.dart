@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
 
 /// #150 follow-up: a named preset for the per-meal kcal share. Users can pick
 /// one of these in Settings → Calculations as a one-tap starting point, then

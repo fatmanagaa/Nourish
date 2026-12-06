@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:opennutritracker/core/data/repository/favourite_meal_repository.dart';
-import 'package:opennutritracker/core/domain/usecase/get_favourite_meals_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/toggle_favourite_meal_usecase.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/repository/favourite_meal_repository.dart';
+import 'package:nourish/core/domain/usecase/get_favourite_meals_usecase.dart';
+import 'package:nourish/core/domain/usecase/toggle_favourite_meal_usecase.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 /// An in-memory Favourites list behind both favourites use cases, so bloc
 /// and widget tests can star and unstar without a Hive box. Keyed the same

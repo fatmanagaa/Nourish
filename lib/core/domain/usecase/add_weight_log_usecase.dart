@@ -1,7 +1,7 @@
-import 'package:opennutritracker/core/data/repository/user_repository.dart';
-import 'package:opennutritracker/core/data/repository/weight_log_repository.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
+import 'package:nourish/core/data/repository/user_repository.dart';
+import 'package:nourish/core/data/repository/weight_log_repository.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/core/utils/extensions.dart';
 
 /// Records a weight reading for a particular day in the historical log.
 ///

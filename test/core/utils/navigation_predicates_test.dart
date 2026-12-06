@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/navigation_predicates.dart';
+import 'package:nourish/core/utils/navigation_predicates.dart';
 
 /// Regression cover for the black screen after logging an intake.
 ///

@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/domain/entity/meal_pattern_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/home/presentation/widgets/intake_vertical_list.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/intake_entity.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/domain/entity/meal_pattern_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/home/presentation/widgets/intake_vertical_list.dart';
 
 void main() {
   group('MealPatternEntity', () {

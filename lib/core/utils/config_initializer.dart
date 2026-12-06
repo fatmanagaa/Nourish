@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/data/data_source/config_data_source.dart';
+import 'package:nourish/core/data/data_source/config_data_source.dart';
 
 /// Seeds an empty config with its defaults if it hasn't been seeded yet.
 ///

@@ -1,6 +1,6 @@
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
 
 /// Runs a probe **behind** whatever started it, and leaves the answer where
 /// the user can read it later.

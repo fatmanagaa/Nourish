@@ -1,19 +1,19 @@
 
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/supported_language.dart';
-import 'package:opennutritracker/core/utils/web_url.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/fdc/fdc_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/fdc/fdc_food_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_food_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/add_meal/util/backend_title.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/utils/id_generator.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/supported_language.dart';
+import 'package:nourish/core/utils/web_url.dart';
+import 'package:nourish/features/add_meal/data/dto/fdc/fdc_const.dart';
+import 'package:nourish/features/add_meal/data/dto/fdc/fdc_food_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_food_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/util/backend_title.dart';
+import 'package:nourish/core/utils/extensions.dart';
 
 /// A number immediately followed by a metric mass or volume unit, as it
 /// appears inside an Open Food Facts `serving_size` string.

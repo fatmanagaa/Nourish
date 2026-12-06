@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/favourite_meal_bloc.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/favourite_meal_bloc.dart';
 
 import '../helpers/fake_favourites.dart';
 

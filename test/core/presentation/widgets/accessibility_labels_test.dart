@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/presentation/widgets/macro_nutriments_widget.dart';
-import 'package:opennutritracker/core/presentation/widgets/placeholder_card.dart';
-import 'package:opennutritracker/features/add_meal/presentation/widgets/meal_search_bar.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/widgets/macro_nutriments_widget.dart';
+import 'package:nourish/core/presentation/widgets/placeholder_card.dart';
+import 'package:nourish/features/add_meal/presentation/widgets/meal_search_bar.dart';
+import 'package:nourish/generated/l10n.dart';
 
 Widget _wrap(Widget child, {double textScale = 1}) => MaterialApp(
   localizationsDelegates: const [S.delegate],

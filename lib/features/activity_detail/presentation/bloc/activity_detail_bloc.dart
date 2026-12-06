@@ -1,20 +1,20 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/domain/entity/custom_activity_template_entity.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/add_custom_activity_template_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/add_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/add_user_activity_usercase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_custom_activity_templates_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_kcal_goal_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_macro_goal_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_user_usecase.dart';
-import 'package:opennutritracker/core/utils/calc/macro_calc.dart';
-import 'package:opennutritracker/core/utils/calc/met_calc.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
+import 'package:nourish/core/domain/entity/custom_activity_template_entity.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/usecase/add_custom_activity_template_usecase.dart';
+import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
+import 'package:nourish/core/domain/usecase/add_user_activity_usercase.dart';
+import 'package:nourish/core/domain/usecase/get_custom_activity_templates_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_kcal_goal_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_macro_goal_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
+import 'package:nourish/core/utils/calc/macro_calc.dart';
+import 'package:nourish/core/utils/calc/met_calc.dart';
+import 'package:nourish/core/utils/id_generator.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
 
 part 'activity_detail_event.dart';
 

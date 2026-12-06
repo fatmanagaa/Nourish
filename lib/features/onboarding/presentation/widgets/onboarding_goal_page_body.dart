@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/goal_suggestion_entity.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_goal_selection_entity.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/features/onboarding/domain/entity/goal_suggestion_entity.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_goal_selection_entity.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class OnboardingGoalPageBody extends StatefulWidget {
   final Function(bool active, UserGoalSelectionEntity? selectedGoal)

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/widgets/app_card.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 class RecipeNutritionSummary extends StatelessWidget {

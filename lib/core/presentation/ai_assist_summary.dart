@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/core/utils/gemini_endpoint.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/gemini_endpoint.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// What the AI meal assistance row says beneath its title, in one place.
 ///

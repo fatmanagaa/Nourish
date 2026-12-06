@@ -1,26 +1,26 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/data/data_source/custom_meal_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/remote_search_cache_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/save_recipe_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/presentation/add_meal_type.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/calendar_day_bloc.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/diary_bloc.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_meal_payload.dart';
-import 'package:opennutritracker/features/home/presentation/bloc/home_bloc.dart';
-import 'package:opennutritracker/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
-import 'package:opennutritracker/features/recipes/presentation/bloc/recipes_bloc.dart';
-import 'package:opennutritracker/features/scanner/domain/usecase/search_product_by_barcode_usecase.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/custom_meals_bloc.dart';
-import 'package:opennutritracker/features/home/presentation/widgets/shared_meal_import_dialogs.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/data_source/custom_meal_data_source.dart';
+import 'package:nourish/core/data/data_source/remote_search_cache_data_source.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/save_recipe_usecase.dart';
+import 'package:nourish/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/presentation/add_meal_type.dart';
+import 'package:nourish/features/diary/presentation/bloc/calendar_day_bloc.dart';
+import 'package:nourish/features/diary/presentation/bloc/diary_bloc.dart';
+import 'package:nourish/features/home/domain/entity/shared_meal_payload.dart';
+import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
+import 'package:nourish/features/recipes/presentation/bloc/recipes_bloc.dart';
+import 'package:nourish/features/scanner/domain/usecase/search_product_by_barcode_usecase.dart';
+import 'package:nourish/features/settings/presentation/bloc/custom_meals_bloc.dart';
+import 'package:nourish/features/home/presentation/widgets/shared_meal_import_dialogs.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class SharedMealImporter {
   final BuildContext context;

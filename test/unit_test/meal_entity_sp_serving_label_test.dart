@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_food_dto.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_food_dto.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 SpFoodDTO _food({
   String source = 'fdc_foundation',

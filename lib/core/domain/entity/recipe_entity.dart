@@ -1,9 +1,9 @@
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/data/dbo/meal_nutriments_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/recipe_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_ingredient_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/core/data/dbo/meal_nutriments_dbo.dart';
+import 'package:nourish/core/data/dbo/recipe_dbo.dart';
+import 'package:nourish/core/domain/entity/recipe_ingredient_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
 
 class RecipeEntity extends Equatable {
   final String id;

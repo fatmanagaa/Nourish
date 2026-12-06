@@ -3,18 +3,18 @@ import 'dart:async';
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
-import 'package:opennutritracker/core/domain/usecase/get_physical_activity_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_user_usecase.dart';
-import 'package:opennutritracker/core/presentation/scanner_orientation_mixin.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/calc/met_calc.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/activity_detail/presentation/bloc/activity_detail_bloc.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/calendar_day_bloc.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/diary_bloc.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_activity_payload.dart';
-import 'package:opennutritracker/features/home/presentation/bloc/home_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/usecase/get_physical_activity_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
+import 'package:nourish/core/presentation/scanner_orientation_mixin.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/calc/met_calc.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/activity_detail/presentation/bloc/activity_detail_bloc.dart';
+import 'package:nourish/features/diary/presentation/bloc/calendar_day_bloc.dart';
+import 'package:nourish/features/diary/presentation/bloc/diary_bloc.dart';
+import 'package:nourish/features/home/domain/entity/shared_activity_payload.dart';
+import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class ImportActivityScannerArguments {
   /// QR text already captured by the standard barcode scanner. When set,

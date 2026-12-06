@@ -2,14 +2,14 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/styles/accent_colors.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/theme_mode_provider.dart';
-import 'package:opennutritracker/features/onboarding/presentation/widgets/onboarding_other_options_page_body.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/accent_colour_screen.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/styles/accent_colors.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/theme_mode_provider.dart';
+import 'package:nourish/features/onboarding/presentation/widgets/onboarding_other_options_page_body.dart';
+import 'package:nourish/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:nourish/features/settings/presentation/widgets/accent_colour_screen.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 /// WCAG 2.x contrast ratio, computed here so the test checks the formula

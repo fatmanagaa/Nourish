@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/custom_icons.dart';
-import 'package:opennutritracker/features/add_meal/presentation/voice/voice_input_button.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/custom_icons.dart';
+import 'package:nourish/features/add_meal/presentation/voice/voice_input_button.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The three ways into the add-food screen besides typing a search: scan a
 /// barcode, photograph the meal, or describe it in words.

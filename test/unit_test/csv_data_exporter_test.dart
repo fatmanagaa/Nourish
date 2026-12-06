@@ -1,12 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/data_source/user_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_type_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_nutriments_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/physical_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/tracked_day_dbo.dart';
-import 'package:opennutritracker/core/utils/csv_data_exporter.dart';
+import 'package:nourish/core/data/data_source/user_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_type_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_nutriments_dbo.dart';
+import 'package:nourish/core/data/dbo/physical_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
+import 'package:nourish/core/utils/csv_data_exporter.dart';
 
 void main() {
   group('CsvDataExporter intake round-trip', () {

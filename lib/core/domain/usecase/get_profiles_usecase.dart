@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/repository/profile_repository.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/repository/profile_repository.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 class GetProfilesUsecase {
   final ProfileRepository _profileRepository;

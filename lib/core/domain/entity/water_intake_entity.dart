@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/data/dbo/water_intake_dbo.dart';
+import 'package:nourish/core/data/dbo/water_intake_dbo.dart';
 
 class WaterIntakeEntity extends Equatable {
   final String id;

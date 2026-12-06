@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/repository/user_activity_repository.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/core/utils/calc/day_boundary_calc.dart';
+import 'package:nourish/core/data/repository/user_activity_repository.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
 
 class GetUserActivityUsecase {
   final UserActivityRepository _userActivityRepository;

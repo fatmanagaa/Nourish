@@ -1,20 +1,20 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/data_source/remote_search_cache_data_source.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/domain/entity/tracked_day_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/add_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/add_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_kcal_goal_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_macro_goal_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/set_day_boundary_usecase.dart';
-import 'package:opennutritracker/core/utils/app_const.dart';
-import 'package:opennutritracker/core/utils/calc/day_boundary_calc.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
+import 'package:nourish/core/data/data_source/remote_search_cache_data_source.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/domain/entity/tracked_day_entity.dart';
+import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_kcal_goal_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_macro_goal_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_tracked_day_usecase.dart';
+import 'package:nourish/core/domain/usecase/set_day_boundary_usecase.dart';
+import 'package:nourish/core/utils/app_const.dart';
+import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
 
 part 'settings_event.dart';
 

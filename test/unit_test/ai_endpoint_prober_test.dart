@@ -4,12 +4,12 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/data/meal_items_api_factory.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_photo_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_photo_encoder.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/data/meal_items_api_factory.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/features/add_meal/domain/meal_photo_interpreter.dart';
+import 'package:nourish/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
+import 'package:nourish/features/add_meal/util/meal_photo_encoder.dart';
 
 /// Answers each request from a script, so the text probe and the photo probe
 /// can be given different outcomes in one run — which is the whole point of

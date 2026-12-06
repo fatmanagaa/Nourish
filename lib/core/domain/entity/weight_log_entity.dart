@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/data/dbo/weight_log_dbo.dart';
+import 'package:nourish/core/data/dbo/weight_log_dbo.dart';
 
 class WeightLogEntity extends Equatable {
   final DateTime date;

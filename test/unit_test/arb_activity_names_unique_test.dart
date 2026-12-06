@@ -4,10 +4,10 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/data_source/physical_activity_data_source.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/data_source/physical_activity_data_source.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 /// No two activities may share an English name.

@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/add_weight_log_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/delete_weight_log_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_user_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_weight_log_usecase.dart';
-import 'package:opennutritracker/core/utils/calc/calendar_day_calc.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/reload_diary_and_trends.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_display_format.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/body_weight_input.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/weight_trend_chart.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/core/domain/usecase/add_weight_log_usecase.dart';
+import 'package:nourish/core/domain/usecase/delete_weight_log_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_weight_log_usecase.dart';
+import 'package:nourish/core/utils/calc/calendar_day_calc.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/reload_diary_and_trends.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_display_format.dart';
+import 'package:nourish/features/profile/presentation/widgets/body_weight_input.dart';
+import 'package:nourish/features/profile/presentation/widgets/weight_trend_chart.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Screen for browsing and adding weight log entries.
 ///

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/domain/entity/custom_activity_template_entity.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/features/activity_detail/presentation/bloc/activity_detail_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/custom_activity_template_entity.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/features/activity_detail/presentation/bloc/activity_detail_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 /// Bottom sheet for the Activity Detail screen.

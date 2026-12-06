@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/presentation/widgets/calories_profile_info_dialog.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/core/utils/reload_diary_and_trends.dart';
-import 'package:opennutritracker/features/home/presentation/bloc/home_bloc.dart';
-import 'package:opennutritracker/features/profile/presentation/bloc/profile_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/presentation/widgets/calories_profile_info_dialog.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/core/utils/reload_diary_and_trends.dart';
+import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/features/profile/presentation/bloc/profile_bloc.dart';
+import 'package:nourish/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 /// Daily kcal/kJ adjustment slider, paired with the TDEE reference and

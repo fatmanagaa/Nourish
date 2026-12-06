@@ -1,7 +1,7 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/dbo/water_intake_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/dbo/water_intake_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 /// Stores water intake entries — one row per sip. We hold every entry rather
 /// than coalescing to a daily total so the "undo last" affordance can roll a

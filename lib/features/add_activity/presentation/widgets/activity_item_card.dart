@@ -1,11 +1,11 @@
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/features/activity_detail/activity_detail_screen.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/presentation/widgets/app_card.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/features/activity_detail/activity_detail_screen.dart';
 
 class ActivityItemCard extends StatelessWidget {
   final PhysicalActivityEntity physicalActivityEntity;

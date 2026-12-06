@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/trends/presentation/trends_calc.dart';
+import 'package:nourish/features/trends/presentation/trends_calc.dart';
 
 DateTime _d(int y, int m, int day) => DateTime(y, m, day);
 

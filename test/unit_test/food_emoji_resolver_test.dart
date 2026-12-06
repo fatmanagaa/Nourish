@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/util/food_emoji_resolver.dart';
+import 'package:nourish/features/add_meal/util/food_emoji_resolver.dart';
 
 void main() {
   group('resolveFoodEmoji — null / empty', () {

@@ -4,8 +4,8 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/core/utils/ai_model_list_api.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/ai_model_list_api.dart';
 
 /// A `/v1/models` body, in the shape all four runtimes serve it.
 String _reply(List<String> ids) => jsonEncode({

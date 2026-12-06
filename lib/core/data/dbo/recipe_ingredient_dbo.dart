@@ -1,6 +1,6 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:json_annotation/json_annotation.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
 
 part 'recipe_ingredient_dbo.g.dart';
 

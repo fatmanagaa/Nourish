@@ -6,9 +6,9 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/features/settings/data/tip_store.dart';
-import 'package:opennutritracker/features/settings/domain/entity/tip_entity.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/features/settings/data/tip_store.dart';
+import 'package:nourish/features/settings/domain/entity/tip_entity.dart';
 
 enum TipJarStatus { loading, failed, ready }
 

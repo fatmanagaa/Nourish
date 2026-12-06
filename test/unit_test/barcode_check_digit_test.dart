@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/scanner/util/barcode_check_digit.dart';
+import 'package:nourish/features/scanner/util/barcode_check_digit.dart';
 
 void main() {
   group('isValidBarcodeCheckDigit', () {

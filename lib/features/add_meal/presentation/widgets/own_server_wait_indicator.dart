@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The loading state for a server the user runs: a wait that reads as
 /// waiting rather than as a hang. #1148.

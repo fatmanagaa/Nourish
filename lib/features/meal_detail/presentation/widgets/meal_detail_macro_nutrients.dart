@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
-import 'package:opennutritracker/features/meal_detail/presentation/widgets/meal_detail_nutriments_table.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/extensions.dart';
+import 'package:nourish/features/meal_detail/presentation/widgets/meal_detail_nutriments_table.dart';
 
 class MealDetailMacroNutrients extends StatelessWidget {
   final String typeString;

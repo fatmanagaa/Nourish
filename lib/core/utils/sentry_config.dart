@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/features/scanner/data/product_not_found_exception.dart';
+import 'package:nourish/features/scanner/data/product_not_found_exception.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
 
 /// The Sentry options a release build runs with, kept out of `main.dart` so

@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:file_picker/file_picker.dart';
-import 'package:opennutritracker/core/data/data_source/custom_meal_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/utils/csv_meal_importer.dart';
+import 'package:nourish/core/data/data_source/custom_meal_data_source.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/utils/csv_meal_importer.dart';
 
 class ImportMealsCsvResult {
   final int imported;

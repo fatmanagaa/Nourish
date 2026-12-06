@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/data/voice/speech_to_text_dictation_service.dart';
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_service.dart';
+import 'package:nourish/features/add_meal/data/voice/speech_to_text_dictation_service.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_service.dart';
 import 'package:speech_to_text/speech_to_text.dart';
 
 /// The plugin, with its locale list held back and `listen` counted.

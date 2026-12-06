@@ -2,16 +2,16 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/core/utils/user_image_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/edit_meal/presentation/edit_meal_screen.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/custom_meals_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/presentation/widgets/app_card.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/core/utils/user_image_storage.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/edit_meal/presentation/edit_meal_screen.dart';
+import 'package:nourish/features/settings/presentation/bloc/custom_meals_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Embeddable list of user-created custom meals (formerly the body of
 /// CustomMealsScreen in Settings). Hosted inside RecipesPage's TabBarView.

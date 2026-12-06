@@ -1,10 +1,10 @@
 import 'package:collection/collection.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/data/repository/user_activity_repository.dart';
-import 'package:opennutritracker/core/data/repository/user_repository.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/utils/calc/calorie_goal_calc.dart';
-import 'package:opennutritracker/core/utils/calc/day_boundary_calc.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/data/repository/user_activity_repository.dart';
+import 'package:nourish/core/data/repository/user_repository.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/utils/calc/calorie_goal_calc.dart';
+import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
 
 class GetKcalGoalUsecase {
   final UserRepository _userRepository;

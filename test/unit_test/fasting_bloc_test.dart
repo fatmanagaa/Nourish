@@ -1,17 +1,17 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/dbo/app_theme_dbo.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/features/fasting/data/repository/fasting_repository.dart';
-import 'package:opennutritracker/features/fasting/domain/entity/fasting_session_entity.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/acknowledge_fasting_warning_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/cancel_fasting_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/complete_fasting_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/get_active_fasting_session_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/start_fasting_usecase.dart';
-import 'package:opennutritracker/features/fasting/presentation/bloc/fasting_bloc.dart';
+import 'package:nourish/core/data/dbo/app_theme_dbo.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/features/fasting/data/repository/fasting_repository.dart';
+import 'package:nourish/features/fasting/domain/entity/fasting_session_entity.dart';
+import 'package:nourish/features/fasting/domain/usecase/acknowledge_fasting_warning_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/cancel_fasting_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/complete_fasting_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/get_active_fasting_session_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/start_fasting_usecase.dart';
+import 'package:nourish/features/fasting/presentation/bloc/fasting_bloc.dart';
 
 /// In-memory fake of [FastingRepository]. Holds sessions by id and tracks
 /// add/update calls so the bloc tests can assert side-effects without needing

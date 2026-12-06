@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 final _log = Logger('SafeUrlLauncher');

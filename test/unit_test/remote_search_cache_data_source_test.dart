@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/remote_search_cache_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_nutriments_dbo.dart';
+import 'package:nourish/core/data/data_source/remote_search_cache_data_source.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_nutriments_dbo.dart';
 
 import '../helpers/hive_test_setup.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/app_locale.dart';
 
 MealNutrimentsDBO _emptyNutriments() => MealNutrimentsDBO(
       energyKcal100: null,

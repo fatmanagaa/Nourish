@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io' show gzip;
 
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
 
 class SharedActivityParseException implements Exception {
   final String message;

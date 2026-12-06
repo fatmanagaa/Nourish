@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_pal_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_weight_goal_entity.dart';
-import 'package:opennutritracker/core/utils/calc/dri_reference.dart';
-import 'package:opennutritracker/features/diary/presentation/widgets/daily_nutrient_panel.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/domain/entity/user_pal_entity.dart';
+import 'package:nourish/core/domain/entity/user_weight_goal_entity.dart';
+import 'package:nourish/core/utils/calc/dri_reference.dart';
+import 'package:nourish/features/diary/presentation/widgets/daily_nutrient_panel.dart';
 
 /// #245: the IOM Dietary Reference Intakes table should return the
 /// canonical adult RDA / AI / UL for a known life-stage, and should

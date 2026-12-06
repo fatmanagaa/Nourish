@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:opennutritracker/features/edit_meal/presentation/bloc/edit_meal_bloc.dart';
+import 'package:nourish/features/edit_meal/presentation/bloc/edit_meal_bloc.dart';
 
 /// Regression test for the Simple-mode multiply-by-100 bug.
 ///

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
+import 'package:nourish/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
 
 void main() {
   group('UnitDropdownItem Enum Tests', () {

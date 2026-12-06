@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/run_ai_endpoint_probe_usecase.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
+import 'package:nourish/features/add_meal/domain/usecase/run_ai_endpoint_probe_usecase.dart';
 
 class _MemoryStorage implements FlutterSecureStorage {
   /// Starts with the agreement already given.

@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/dbo/app_theme_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/data/dbo/app_theme_dbo.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
 
 /// Tests for the fallback logic in [ConfigEntity.fromConfigDBO] that maps
 /// the legacy single `usesImperialUnits` flag to the three independent unit

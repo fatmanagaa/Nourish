@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
 
 /// Mirrors the rounding the edit-meal screen applies when it folds a
 /// user-typed energy value back to stored kcal (one decimal place is

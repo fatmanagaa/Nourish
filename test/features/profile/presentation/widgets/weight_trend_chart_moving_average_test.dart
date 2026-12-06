@@ -2,10 +2,10 @@ import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/weight_trend_chart.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/features/profile/presentation/widgets/weight_trend_chart.dart';
+import 'package:nourish/generated/l10n.dart';
 
 // #1119: rolling-mean overlay on the weight-trend chart. The primary line
 // stays on every raw reading; the moving-average line is drawn on top of it

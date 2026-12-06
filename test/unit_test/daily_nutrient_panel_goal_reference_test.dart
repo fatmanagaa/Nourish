@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/tracked_day_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_pal_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_weight_goal_entity.dart';
-import 'package:opennutritracker/features/diary/presentation/widgets/daily_nutrient_panel.dart';
+import 'package:nourish/core/domain/entity/tracked_day_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/domain/entity/user_pal_entity.dart';
+import 'package:nourish/core/domain/entity/user_weight_goal_entity.dart';
+import 'package:nourish/features/diary/presentation/widgets/daily_nutrient_panel.dart';
 
 /// #173 (+follow-up): the daily micronutrient panel uses ten nutrient
 /// references the user can override per day. The original commit

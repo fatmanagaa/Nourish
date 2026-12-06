@@ -1,12 +1,12 @@
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/presentation/sources_screen.dart';
-import 'package:opennutritracker/core/presentation/widgets/calories_profile_info_dialog.dart';
-import 'package:opennutritracker/core/utils/bounds/validator.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_gender_selection_entity.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/presentation/sources_screen.dart';
+import 'package:nourish/core/presentation/widgets/calories_profile_info_dialog.dart';
+import 'package:nourish/core/utils/bounds/validator.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_gender_selection_entity.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class OnboardingAboutYouPageBody extends StatefulWidget {
   final Function(

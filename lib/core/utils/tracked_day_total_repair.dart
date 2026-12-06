@@ -1,10 +1,10 @@
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/data_source/config_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/tracked_day_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_entity.dart';
-import 'package:opennutritracker/core/utils/calc/day_boundary_calc.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/data_source/config_data_source.dart';
+import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/intake_entity.dart';
+import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 final _log = Logger('TrackedDayTotalRepair');
 

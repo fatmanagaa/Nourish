@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/data_source/config_data_source.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
-import 'package:opennutritracker/core/utils/tracked_day_reconciler.dart';
+import 'package:nourish/core/data/data_source/config_data_source.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/utils/tracked_day_reconciler.dart';
 
 /// Changes the diary's "Day starts at" boundary (#139).
 ///

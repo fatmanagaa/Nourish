@@ -3,10 +3,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/intl.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/weight_trend_chart.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/features/profile/presentation/widgets/weight_trend_chart.dart';
+import 'package:nourish/generated/l10n.dart';
 
 // #1207: the chart's window is `windowDays` calendar days ending today, and
 // one calendar day is one x unit. Entries are stored at local midnight, so

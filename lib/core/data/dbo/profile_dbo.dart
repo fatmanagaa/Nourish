@@ -1,5 +1,5 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
 
 part 'profile_dbo.g.dart';
 

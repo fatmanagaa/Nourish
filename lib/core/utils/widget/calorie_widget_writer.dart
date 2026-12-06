@@ -3,9 +3,9 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:home_widget/home_widget.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_labels.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_snapshot.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_labels.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_snapshot.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 /// Writes a [CalorieWidgetSnapshot] where the widget extension can read it.

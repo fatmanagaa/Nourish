@@ -2,15 +2,15 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/app_const.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
-import 'package:opennutritracker/features/settings/domain/entity/tip_entity.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/tip_jar_cubit.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/settings_rows.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/app_const.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
+import 'package:nourish/features/settings/domain/entity/tip_entity.dart';
+import 'package:nourish/features/settings/presentation/bloc/tip_jar_cubit.dart';
+import 'package:nourish/features/settings/presentation/widgets/settings_rows.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:share_plus/share_plus.dart';
 
 /// Support OpenNutriTracker: seven ways to help the app, reached only from

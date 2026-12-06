@@ -1,8 +1,8 @@
-import 'package:opennutritracker/core/data/data_source/custom_meal_data_source.dart';
-import 'package:opennutritracker/core/data/repository/favourite_meal_repository.dart';
-import 'package:opennutritracker/core/data/repository/intake_repository.dart';
-import 'package:opennutritracker/core/domain/usecase/add_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
+import 'package:nourish/core/data/data_source/custom_meal_data_source.dart';
+import 'package:nourish/core/data/repository/favourite_meal_repository.dart';
+import 'package:nourish/core/data/repository/intake_repository.dart';
+import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
 
 /// Result of a merge: how many past diary entries were rewritten so the
 /// caller can show a friendly confirmation to the person who triggered it.

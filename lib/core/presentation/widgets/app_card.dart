@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
 
 /// The one card surface of the friendly-flat design: a rounded tile with a
 /// hairline border and a single soft, low shadow. Quiet depth — enough to lift

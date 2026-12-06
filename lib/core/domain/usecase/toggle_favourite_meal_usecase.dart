@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/repository/favourite_meal_repository.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/repository/favourite_meal_repository.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 class ToggleFavouriteMealUsecase {
   final FavouriteMealRepository _favouriteMealRepository;

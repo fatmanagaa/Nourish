@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// #284: Dialog for setting the weekly weight change rate. The dialog
 /// returns one of three [WeeklyWeightGoalResult] cases:

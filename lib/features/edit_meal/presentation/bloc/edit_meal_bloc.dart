@@ -1,17 +1,17 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/data/data_source/custom_meal_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/data/repository/favourite_meal_repository.dart';
-import 'package:opennutritracker/core/data/repository/intake_repository.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/utils/barcode_validator.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/core/data/data_source/custom_meal_data_source.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/data/repository/favourite_meal_repository.dart';
+import 'package:nourish/core/data/repository/intake_repository.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/utils/barcode_validator.dart';
+import 'package:nourish/core/utils/extensions.dart';
+import 'package:nourish/core/utils/id_generator.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
 
 part 'edit_meal_state.dart';
 

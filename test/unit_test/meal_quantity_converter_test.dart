@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/meal_detail/util/meal_quantity_converter.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/meal_detail/util/meal_quantity_converter.dart';
 
 MealEntity meal({double? servingQuantity, double? energyKcal100}) => MealEntity(
   code: 'test',

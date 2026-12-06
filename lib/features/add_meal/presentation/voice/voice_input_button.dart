@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/utils/secure_app_storage_provider.dart';
-import 'package:opennutritracker/features/add_meal/data/voice/speech_to_text_dictation_service.dart';
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_service.dart';
-import 'package:opennutritracker/features/add_meal/presentation/voice/dictation_session.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/secure_app_storage_provider.dart';
+import 'package:nourish/features/add_meal/data/voice/speech_to_text_dictation_service.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_service.dart';
+import 'package:nourish/features/add_meal/presentation/voice/dictation_session.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// A language chip and a microphone for a meal-description field.
 ///

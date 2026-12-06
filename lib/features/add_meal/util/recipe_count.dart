@@ -1,4 +1,4 @@
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 /// Whether a bare [count] of [meal] asks for more servings than its recipe
 /// makes in a batch.

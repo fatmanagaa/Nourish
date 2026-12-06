@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 void main() {
   group('parseMealText segmentation', () {

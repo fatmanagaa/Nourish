@@ -1,5 +1,5 @@
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
 
 final _log = Logger('OFFJsonHelpers');
 

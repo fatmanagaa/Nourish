@@ -1,5 +1,5 @@
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/domain/entity/user_weight_goal_entity.dart';
+import 'package:nourish/core/domain/entity/user_weight_goal_entity.dart';
 
 part 'user_weight_goal_dbo.g.dart';
 

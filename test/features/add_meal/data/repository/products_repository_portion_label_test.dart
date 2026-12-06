@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/off_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/sp_food_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_word_response_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_food_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/repository/products_repository.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/data/data_sources/off_data_source.dart';
+import 'package:nourish/features/add_meal/data/data_sources/sp_food_data_source.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_word_response_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_food_dto.dart';
+import 'package:nourish/features/add_meal/data/repository/products_repository.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
 
 SpFoodDTO _food(
   int id,

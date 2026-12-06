@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_match.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/util/portion_match.dart';
 
 MealPortionEntity _p(String label, {double grams = 1, String? en}) =>
     MealPortionEntity(

@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/data/dbo/fasting_session_dbo.dart';
+import 'package:nourish/core/data/dbo/fasting_session_dbo.dart';
 
 /// Plain domain model for a fasting session. End-state is represented by two
 /// independent timestamps so the UI never has to ask "did the user fail" —

@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/barcode_validator.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/edit_meal/presentation/bloc/edit_meal_bloc.dart';
+import 'package:nourish/core/utils/barcode_validator.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/edit_meal/presentation/bloc/edit_meal_bloc.dart';
 
 /// The Barcode field on Edit Meal (#167) was meant to clear a stored code
 /// when blanked, but the screen turned an empty field into `null`, which

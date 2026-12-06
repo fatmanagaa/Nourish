@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/url_const.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/url_const.dart';
+import 'package:nourish/generated/l10n.dart';
 
 void main() {
   group('URLConst.privacyPolicyFor', () {

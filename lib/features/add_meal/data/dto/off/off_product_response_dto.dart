@@ -1,8 +1,8 @@
 // ignore_for_file: non_constant_identifier_names
 
 import 'package:json_annotation/json_annotation.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_json_helpers.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_json_helpers.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
 
 part 'off_product_response_dto.g.dart';
 

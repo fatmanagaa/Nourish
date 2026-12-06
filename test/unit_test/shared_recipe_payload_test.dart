@@ -2,15 +2,15 @@ import 'dart:convert';
 import 'dart:io' show gzip;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/repository/recipe_repository.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_ingredient_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/save_recipe_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_meal_payload.dart';
-import 'package:opennutritracker/features/recipes/domain/entity/shared_recipe_payload.dart';
+import 'package:nourish/core/data/repository/recipe_repository.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/entity/recipe_ingredient_entity.dart';
+import 'package:nourish/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
+import 'package:nourish/core/domain/usecase/save_recipe_usecase.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/home/domain/entity/shared_meal_payload.dart';
+import 'package:nourish/features/recipes/domain/entity/shared_recipe_payload.dart';
 
 RecipeEntity _testRecipe() {
   final flour = MealEntity(

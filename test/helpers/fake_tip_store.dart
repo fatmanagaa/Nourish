@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/features/settings/data/tip_store.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/features/settings/data/tip_store.dart';
 
 /// A [TipStore] whose answers each test sets, and which records every call
 /// the tip jar makes.

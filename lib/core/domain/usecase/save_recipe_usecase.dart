@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/repository/recipe_repository.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
+import 'package:nourish/core/data/repository/recipe_repository.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
 
 class SaveRecipeUseCase {
   final RecipeRepository _repository;

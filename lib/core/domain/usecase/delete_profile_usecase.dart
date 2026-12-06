@@ -1,8 +1,8 @@
-import 'package:opennutritracker/core/data/repository/profile_repository.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/switch_profile_usecase.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
-import 'package:opennutritracker/core/utils/user_image_storage.dart';
+import 'package:nourish/core/data/repository/profile_repository.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/domain/usecase/switch_profile_usecase.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/utils/user_image_storage.dart';
 
 class DeleteProfileUsecase {
   final ProfileRepository _profileRepository;

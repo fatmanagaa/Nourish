@@ -1,9 +1,9 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:json_annotation/json_annotation.dart';
-import 'package:opennutritracker/core/data/dbo/meal_nutriments_dbo.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
-import 'package:opennutritracker/core/utils/web_url.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/dbo/meal_nutriments_dbo.dart';
+import 'package:nourish/core/utils/extensions.dart';
+import 'package:nourish/core/utils/web_url.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 part 'meal_dbo.g.dart';
 

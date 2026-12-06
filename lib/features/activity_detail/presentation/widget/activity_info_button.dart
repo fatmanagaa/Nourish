@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
-import 'package:opennutritracker/core/utils/url_const.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/utils/url_const.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class ActivityInfoButton extends StatelessWidget {
   const ActivityInfoButton({super.key});

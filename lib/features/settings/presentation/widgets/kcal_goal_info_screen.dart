@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/core/domain/entity/kcal_goal_breakdown_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_kcal_goal_breakdown_usecase.dart';
-import 'package:opennutritracker/core/presentation/sources_screen.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/calc/macro_calc.dart';
-import 'package:opennutritracker/core/utils/energy_display.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/url_const.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/core/domain/entity/kcal_goal_breakdown_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/domain/usecase/get_kcal_goal_breakdown_usecase.dart';
+import 'package:nourish/core/presentation/sources_screen.dart';
+import 'package:nourish/core/presentation/widgets/app_card.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/calc/macro_calc.dart';
+import 'package:nourish/core/utils/energy_display.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/url_const.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
 
 /// Transparency screen: shows every variable and intermediate step behind
 /// today's kcal goal, so the number on the home screen is fully auditable

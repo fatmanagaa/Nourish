@@ -1,13 +1,13 @@
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_pal_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_weight_goal_entity.dart';
-import 'package:opennutritracker/core/utils/calc/calorie_goal_calc.dart';
-import 'package:opennutritracker/core/utils/calc/macro_calc.dart';
-import 'package:opennutritracker/core/utils/calc/pal_calc.dart';
-import 'package:opennutritracker/core/utils/calc/tdee_calc.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/domain/entity/user_pal_entity.dart';
+import 'package:nourish/core/domain/entity/user_weight_goal_entity.dart';
+import 'package:nourish/core/utils/calc/calorie_goal_calc.dart';
+import 'package:nourish/core/utils/calc/macro_calc.dart';
+import 'package:nourish/core/utils/calc/pal_calc.dart';
+import 'package:nourish/core/utils/calc/tdee_calc.dart';
 
 /// Snapshot of every variable and intermediate result that goes into the
 /// daily kcal goal, for the transparency screen ("How your calorie goal is

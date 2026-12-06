@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 /// Display-layer helpers for rendering energy values in either kcal or

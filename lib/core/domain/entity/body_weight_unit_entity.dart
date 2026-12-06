@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The unit a person's body weight is shown and entered in. Independent of the
 /// food and height unit preferences so a user can weigh themselves in stones

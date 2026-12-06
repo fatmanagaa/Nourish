@@ -1,13 +1,13 @@
-import 'package:opennutritracker/core/data/data_source/user_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_type_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_nutriments_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/physical_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/tracked_day_dbo.dart';
-import 'package:opennutritracker/core/utils/csv_row_parser.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
-import 'package:opennutritracker/core/utils/web_url.dart';
+import 'package:nourish/core/data/data_source/user_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_type_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_nutriments_dbo.dart';
+import 'package:nourish/core/data/dbo/physical_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
+import 'package:nourish/core/utils/csv_row_parser.dart';
+import 'package:nourish/core/utils/extensions.dart';
+import 'package:nourish/core/utils/web_url.dart';
 
 /// Serializes the three exportable Hive datasets (intakes, user activities,
 /// tracked days) to flat CSV alongside the existing JSON export. The same

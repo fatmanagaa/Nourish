@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/presentation/widgets/badged_title.dart';
+import 'package:nourish/core/presentation/widgets/badged_title.dart';
 
 /// [BadgedTitle] carries AGENTS.md's "row titles must not overflow" rule for
 /// every screen that shows a badge, so the rule is measured here once rather

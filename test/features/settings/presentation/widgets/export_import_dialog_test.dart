@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/calendar_day_bloc.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/diary_bloc.dart';
-import 'package:opennutritracker/features/home/presentation/bloc/home_bloc.dart';
-import 'package:opennutritracker/features/profile/presentation/bloc/profile_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/export_import_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/export_import_dialog.dart';
-import 'package:opennutritracker/features/trends/presentation/bloc/trends_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/diary/presentation/bloc/calendar_day_bloc.dart';
+import 'package:nourish/features/diary/presentation/bloc/diary_bloc.dart';
+import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/features/profile/presentation/bloc/profile_bloc.dart';
+import 'package:nourish/features/settings/presentation/bloc/export_import_bloc.dart';
+import 'package:nourish/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:nourish/features/settings/presentation/widgets/export_import_dialog.dart';
+import 'package:nourish/features/trends/presentation/bloc/trends_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Sits in the state an import ends in, so the dialog runs its reload.
 class _SucceededExportImportBloc extends Fake implements ExportImportBloc {

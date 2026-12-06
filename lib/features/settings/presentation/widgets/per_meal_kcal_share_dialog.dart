@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/entity/meal_pattern_entity.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/calendar_day_bloc.dart';
-import 'package:opennutritracker/features/home/presentation/bloc/home_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/meal_pattern_entity.dart';
+import 'package:nourish/features/diary/presentation/bloc/calendar_day_bloc.dart';
+import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// #150: Split the daily kcal goal across breakfast / lunch / dinner /
 /// snack. Moving any one slider rebalances the other three

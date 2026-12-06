@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/json_recipe_importer.dart';
+import 'package:nourish/core/utils/json_recipe_importer.dart';
 
 // #1139: a JSON recipe carrying an explicit `totalWeight` lost that override
 // on save, because the JSON import use case called SaveRecipeUseCase without

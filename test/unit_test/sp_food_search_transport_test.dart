@@ -3,11 +3,11 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/core/data/data_source/config_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/sp_food_data_source.dart';
+import 'package:nourish/core/data/data_source/config_data_source.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/add_meal/data/data_sources/sp_food_data_source.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../helpers/hive_test_setup.dart';

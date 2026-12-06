@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/presentation/ai_assist_summary.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/core/utils/gemini_endpoint.dart';
-import 'package:opennutritracker/features/add_meal/data/meal_items_api_factory.dart';
-import 'package:opennutritracker/features/add_meal/data/openai_compatible_meal_items_api.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/ai_assist_summary.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/gemini_endpoint.dart';
+import 'package:nourish/features/add_meal/data/meal_items_api_factory.dart';
+import 'package:nourish/features/add_meal/data/openai_compatible_meal_items_api.dart';
+import 'package:nourish/generated/l10n.dart';
 
 void main() {
   group('the paragraph that names where a user\'s data goes', () {

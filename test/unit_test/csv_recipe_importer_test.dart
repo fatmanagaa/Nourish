@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/csv_recipe_importer.dart';
+import 'package:nourish/core/utils/csv_recipe_importer.dart';
 
 void main() {
   group('CsvRecipeImporter', () {

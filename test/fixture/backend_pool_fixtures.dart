@@ -1,8 +1,8 @@
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_food_dto.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
-import 'package:opennutritracker/features/add_meal/util/backend_title.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_food_dto.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/util/backend_title.dart';
 
 /// A `food_summary` row as `search_food_summary` returns it, with the
 /// deliverable portions `portions_by_food_ids` delivers for it: id, name,

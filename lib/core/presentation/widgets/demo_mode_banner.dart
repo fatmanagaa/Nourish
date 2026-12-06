@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/demo/demo_seeder.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/demo/demo_seeder.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Persistent banner shown above every tab of `MainScreen` while the
 /// active profile holds seeded sample data (see

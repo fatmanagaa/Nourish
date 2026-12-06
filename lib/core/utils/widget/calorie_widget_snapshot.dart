@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:opennutritracker/core/utils/calc/day_boundary_calc.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_labels.dart';
+import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_labels.dart';
 
 /// The macro rows the widget shows under the ring, in grams. Grams are
 /// what the home screen itself displays, and the macro goals already

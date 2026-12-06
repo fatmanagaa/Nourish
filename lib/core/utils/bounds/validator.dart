@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/utils/bounds/ranges_const.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/bounds/ranges_const.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
 
 class ValueValidator {
   static String? heightStringValidator(

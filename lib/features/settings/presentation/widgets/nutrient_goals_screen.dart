@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/utils/custom_text_input_formatter.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/calendar_day_bloc.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/diary_bloc.dart';
-import 'package:opennutritracker/features/diary/presentation/widgets/daily_nutrient_panel.dart';
-import 'package:opennutritracker/features/home/presentation/bloc/home_bloc.dart';
-import 'package:opennutritracker/features/profile/presentation/bloc/profile_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/utils/custom_text_input_formatter.dart';
+import 'package:nourish/features/diary/presentation/bloc/calendar_day_bloc.dart';
+import 'package:nourish/features/diary/presentation/bloc/diary_bloc.dart';
+import 'package:nourish/features/diary/presentation/widgets/daily_nutrient_panel.dart';
+import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/features/profile/presentation/bloc/profile_bloc.dart';
+import 'package:nourish/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// #173 + follow-up: full screen rather than a dialog because the ten
 /// nutrient sliders are tall enough to need real scroll room on a

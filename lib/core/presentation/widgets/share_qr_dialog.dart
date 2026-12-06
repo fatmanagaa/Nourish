@@ -4,8 +4,8 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 import 'package:share_plus/share_plus.dart';

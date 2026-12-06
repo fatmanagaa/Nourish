@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/config_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/data_source/config_data_source.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 import '../helpers/hive_test_setup.dart';
 

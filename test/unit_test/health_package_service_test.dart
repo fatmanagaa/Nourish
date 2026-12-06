@@ -1,9 +1,9 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:health/health.dart';
-import 'package:opennutritracker/core/data/data_source/health/external_workout.dart';
-import 'package:opennutritracker/core/data/data_source/health/health_connect_workout_reader.dart';
-import 'package:opennutritracker/core/data/data_source/health/health_package_service.dart';
+import 'package:nourish/core/data/data_source/health/external_workout.dart';
+import 'package:nourish/core/data/data_source/health/health_connect_workout_reader.dart';
+import 'package:nourish/core/data/data_source/health/health_package_service.dart';
 
 /// Stands in for the plugin's own entry point so the grant bookkeeping can be
 /// exercised without a platform channel.

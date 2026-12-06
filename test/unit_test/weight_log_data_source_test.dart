@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/weight_log_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/weight_log_dbo.dart';
+import 'package:nourish/core/data/data_source/weight_log_data_source.dart';
+import 'package:nourish/core/data/dbo/weight_log_dbo.dart';
 
 import '../helpers/hive_test_setup.dart';
 import '../helpers/fake_hive_db_provider.dart';

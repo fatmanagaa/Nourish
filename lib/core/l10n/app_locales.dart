@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:opennutritracker/core/l10n/shipped_locales.dart';
+import 'package:nourish/core/l10n/shipped_locales.dart';
 
 /// The locales the app resolves against: gen-l10n's list narrowed to the
 /// languages in [shippedLocales], in gen-l10n's order (English first).

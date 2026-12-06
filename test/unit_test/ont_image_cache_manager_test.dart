@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/ont_image_cache_manager.dart';
+import 'package:nourish/core/utils/ont_image_cache_manager.dart';
 
 /// The image cache's JSON index is rewritten in place, so a process killed
 /// mid-save leaves an empty or truncated file. The plugin recovers from that

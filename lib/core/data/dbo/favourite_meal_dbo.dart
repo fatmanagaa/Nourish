@@ -2,8 +2,8 @@ import 'dart:convert';
 
 import 'package:hive_ce/hive.dart';
 import 'package:json_annotation/json_annotation.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/utils/id_generator.dart';
 import 'package:uuid/uuid.dart';
 
 part 'favourite_meal_dbo.g.dart';

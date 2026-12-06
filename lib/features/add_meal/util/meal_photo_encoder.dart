@@ -2,9 +2,9 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_image_compress/flutter_image_compress.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_photo_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/util/photo_metadata.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/domain/meal_photo_interpreter.dart';
+import 'package:nourish/features/add_meal/util/photo_metadata.dart';
 
 /// The container a photo is encoded into. **Quality and size are identical
 /// either way** — only the container changes.

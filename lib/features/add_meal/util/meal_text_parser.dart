@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/utils/food_name_validator.dart';
+import 'package:nourish/core/utils/food_name_validator.dart';
 
 /// Upper bound for a parsed quantity, matching the manual-entry check in
 /// meal_detail_bottom_sheet.dart.

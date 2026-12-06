@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/off_data_source.dart';
+import 'package:nourish/features/add_meal/data/data_sources/off_data_source.dart';
 
 const _salHost = 'search.openfoodfacts.org';
 const _legacyPath = '/cgi/search.pl';

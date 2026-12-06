@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_display_format.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_display_format.dart';
 
 void main() {
   // Labels are passed as plain strings so the pure function can be tested

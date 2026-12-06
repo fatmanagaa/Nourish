@@ -1,8 +1,8 @@
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/dbo/profile_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
-import 'package:opennutritracker/core/utils/secure_app_storage_provider.dart';
+import 'package:nourish/core/data/dbo/profile_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/utils/id_generator.dart';
+import 'package:nourish/core/utils/secure_app_storage_provider.dart';
 
 final _log = Logger('ProfileBootstrap');
 

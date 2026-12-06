@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/notification_service.dart';
-import 'package:opennutritracker/features/fasting/presentation/bloc/fasting_bloc.dart';
-import 'package:opennutritracker/features/fasting/presentation/widgets/fasting_warning_dialog.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/widgets/app_card.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/notification_service.dart';
+import 'package:nourish/features/fasting/presentation/bloc/fasting_bloc.dart';
+import 'package:nourish/features/fasting/presentation/widgets/fasting_warning_dialog.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Preset fasting windows offered in the UI. Kept here rather than in the
 /// bloc because they are purely a presentation concern — the data layer only

@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
 
 /// The one measured thing a non-default model's row says about it.
 ///

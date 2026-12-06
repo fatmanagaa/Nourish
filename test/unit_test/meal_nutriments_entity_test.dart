@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/dbo/meal_nutriments_dbo.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/fdc/fdc_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/fdc/fdc_food_nutriment_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_nutriments_dto.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/core/data/dbo/meal_nutriments_dbo.dart';
+import 'package:nourish/features/add_meal/data/dto/fdc/fdc_const.dart';
+import 'package:nourish/features/add_meal/data/dto/fdc/fdc_food_nutriment_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_nutriments_dto.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
 
 FDCFoodNutrimentDTO _fdc(int id, double amount) =>
     FDCFoodNutrimentDTO(nutrientId: id, amount: amount);

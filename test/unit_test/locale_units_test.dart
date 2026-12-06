@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/utils/locale_units.dart';
-import 'package:opennutritracker/core/utils/off_country.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/utils/locale_units.dart';
+import 'package:nourish/core/utils/off_country.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
 
 void main() {
   group('countryCodeFromLocale', () {

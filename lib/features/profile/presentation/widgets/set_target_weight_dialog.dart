@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:horizontal_picker/horizontal_picker.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_picker_bounds.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/body_weight_input.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_picker_bounds.dart';
+import 'package:nourish/features/profile/presentation/widgets/body_weight_input.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Outcome of [SetTargetWeightDialog]. The dialog has three exits:
 ///

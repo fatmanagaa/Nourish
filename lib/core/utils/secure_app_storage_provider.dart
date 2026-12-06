@@ -3,8 +3,8 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
-import 'package:opennutritracker/core/utils/hive_storage_integrity_exception.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/utils/hive_storage_integrity_exception.dart';
 import 'package:path_provider/path_provider.dart';
 
 class SecureAppStorageProvider {

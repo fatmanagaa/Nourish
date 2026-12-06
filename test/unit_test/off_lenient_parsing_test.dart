@@ -5,11 +5,11 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/off_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_response_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_word_response_dto.dart';
-import 'package:opennutritracker/features/scanner/data/product_not_found_exception.dart';
+import 'package:nourish/features/add_meal/data/data_sources/off_data_source.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_response_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_word_response_dto.dart';
+import 'package:nourish/features/scanner/data/product_not_found_exception.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 Map<String, dynamic> _goodProduct(String code) => {

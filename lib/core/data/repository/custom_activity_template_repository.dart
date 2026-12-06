@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/data_source/custom_activity_template_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/custom_activity_template_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/custom_activity_template_entity.dart';
+import 'package:nourish/core/data/data_source/custom_activity_template_data_source.dart';
+import 'package:nourish/core/data/data_source/custom_activity_template_dbo.dart';
+import 'package:nourish/core/domain/entity/custom_activity_template_entity.dart';
 
 /// Repository for saved Custom activity templates (#70 follow-up).
 ///

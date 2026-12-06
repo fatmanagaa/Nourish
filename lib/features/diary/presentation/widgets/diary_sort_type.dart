@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/domain/entity/intake_entity.dart';
+import 'package:nourish/core/domain/entity/intake_entity.dart';
 
 /// How a meal section should be sorted in the diary day view.
 ///

@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/utils/locale_units.dart';
+import 'package:nourish/core/utils/locale_units.dart';
 
 /// Derives the user's Open Food Facts country tag (e.g. `en:united-kingdom`)
 /// from a platform locale name like `en_GB`, so the food search can softly

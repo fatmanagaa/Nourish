@@ -3,8 +3,8 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/core/utils/sentry_config.dart';
-import 'package:opennutritracker/features/scanner/data/product_not_found_exception.dart';
+import 'package:nourish/core/utils/sentry_config.dart';
+import 'package:nourish/features/scanner/data/product_not_found_exception.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
 
 /// Print breadcrumbs are the one Sentry setting this app cannot let drift back

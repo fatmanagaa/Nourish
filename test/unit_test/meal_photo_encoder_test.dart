@@ -2,8 +2,8 @@ import 'dart:io';
 
 import 'package:flutter_image_compress/flutter_image_compress.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_photo_encoder.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/util/meal_photo_encoder.dart';
 
 import '../fixture/photo_fixtures.dart';
 

@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/data_source/health/health_connect_workout_reader.dart';
+import 'package:nourish/core/data/data_source/health/health_connect_workout_reader.dart';
 
 /// The decoding half of the Health Connect session read. The Kotlin half is
 /// exercised on a device; what is worth pinning here is that a malformed

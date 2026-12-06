@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 class EditActivityDialog extends StatefulWidget {

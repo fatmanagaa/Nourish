@@ -1,9 +1,9 @@
 import 'dart:io' show Platform;
 
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/data_source/health/health_package_service.dart';
-import 'package:opennutritracker/core/data/data_source/health/health_service.dart';
-import 'package:opennutritracker/core/data/data_source/health/noop_health_service.dart';
+import 'package:nourish/core/data/data_source/health/health_package_service.dart';
+import 'package:nourish/core/data/data_source/health/health_service.dart';
+import 'package:nourish/core/data/data_source/health/noop_health_service.dart';
 
 final _log = Logger('HealthServiceFactory');
 

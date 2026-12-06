@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 /// The placeholder in the bulk-add text field is instructional — it is the
 /// only place the syntax is explained, so a hint the parser cannot read

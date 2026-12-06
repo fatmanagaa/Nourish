@@ -2,10 +2,10 @@ import 'dart:convert';
 import 'dart:ui' show Locale;
 
 import 'package:flutter/widgets.dart' show basicLocaleListResolution;
-import 'package:opennutritracker/core/l10n/app_locales.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_snapshot.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/l10n/app_locales.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_snapshot.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The iOS widget's text, translated on the Dart side.
 ///

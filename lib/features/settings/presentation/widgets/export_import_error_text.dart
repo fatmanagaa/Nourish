@@ -1,5 +1,5 @@
-import 'package:opennutritracker/features/settings/domain/export_import_failure.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/features/settings/domain/export_import_failure.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The sentence the Export / Import dialogs show for a failed operation.
 ///

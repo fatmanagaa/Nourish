@@ -1,5 +1,5 @@
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/hive_registrar.g.dart';
+import 'package:nourish/hive_registrar.g.dart';
 
 /// Process-wide flag — Hive's TypeRegistry is shared across all tests in
 /// the same `flutter test` run, so calling `Hive.registerAdapter(...)`

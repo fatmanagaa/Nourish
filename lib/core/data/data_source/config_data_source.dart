@@ -1,8 +1,8 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/dbo/app_theme_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/dbo/app_theme_dbo.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 /// Reads and writes the app config, which is split across two boxes:
 ///

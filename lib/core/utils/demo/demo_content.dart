@@ -5,21 +5,21 @@ import 'package:flutter/services.dart';
 import 'package:logging/logging.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'package:opennutritracker/core/domain/entity/custom_activity_template_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_ingredient_entity.dart';
-import 'package:opennutritracker/core/domain/entity/water_intake_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/add_custom_activity_template_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/save_recipe_usecase.dart';
-import 'package:opennutritracker/core/utils/demo/unsplash_attribution.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/user_image_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/core/domain/entity/custom_activity_template_entity.dart';
+import 'package:nourish/core/domain/entity/intake_entity.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/entity/recipe_ingredient_entity.dart';
+import 'package:nourish/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/core/domain/usecase/add_custom_activity_template_usecase.dart';
+import 'package:nourish/core/domain/usecase/save_recipe_usecase.dart';
+import 'package:nourish/core/utils/demo/unsplash_attribution.dart';
+import 'package:nourish/core/utils/id_generator.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/user_image_storage.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
 
 /// Shared, duration-agnostic demo content: the curated food set, activity
 /// pool, recipes, and the algorithm that turns a day's macro targets into

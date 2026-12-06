@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/features/home/presentation/widgets/log_water_dialog.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/features/home/presentation/widgets/log_water_dialog.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// #32: hydration chip that sits next to the weight chip on the home
 /// screen. Reads `waterMlToday` and `waterGoalMl` from `HomeLoadedState`

@@ -3,12 +3,12 @@ import 'dart:ui' show Locale;
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/locale_provider.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_labels.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_snapshot.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_writer.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/locale_provider.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_labels.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_snapshot.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_writer.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 void main() {

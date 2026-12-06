@@ -1,7 +1,7 @@
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_unit.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/features/add_meal/util/portion_unit.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
 
 /// Converts a user-entered amount into the base unit the nutriment values
 /// are expressed in (grams or millilitres).

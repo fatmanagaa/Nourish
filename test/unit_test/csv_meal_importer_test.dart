@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/csv_meal_importer.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/utils/csv_meal_importer.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 void main() {
   group('CsvMealImporter.parse', () {

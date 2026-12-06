@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/presentation/widgets/error_dialog.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/widgets/error_dialog.dart';
+import 'package:nourish/generated/l10n.dart';
 
 Widget _wrap(Widget child) => MaterialApp(
   localizationsDelegates: const [

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/bounds/ranges_const.dart';
-import 'package:opennutritracker/core/utils/bounds/validator.dart';
+import 'package:nourish/core/utils/bounds/ranges_const.dart';
+import 'package:nourish/core/utils/bounds/validator.dart';
 
 /// Birthday bounds: the picker used to open on yesterday and accept any age,
 /// and the profile screen accepted dates as far out as 2100. These pin the

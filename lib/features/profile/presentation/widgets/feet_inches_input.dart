@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/utils/bounds/validator.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/bounds/validator.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Two coupled fields for entering height in feet and inches, the way it is
 /// actually read ("5 ft 9 in") rather than decimal feet. Always reports a

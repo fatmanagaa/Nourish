@@ -1,13 +1,13 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/data_source/custom_meal_data_source.dart';
-import 'package:opennutritracker/core/data/repository/favourite_meal_repository.dart';
-import 'package:opennutritracker/core/domain/usecase/add_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/delete_intake_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_intake_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/merge_custom_meals_usecase.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/data_source/custom_meal_data_source.dart';
+import 'package:nourish/core/data/repository/favourite_meal_repository.dart';
+import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
+import 'package:nourish/core/domain/usecase/delete_intake_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_intake_usecase.dart';
+import 'package:nourish/core/domain/usecase/merge_custom_meals_usecase.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 part 'custom_meals_event.dart';
 part 'custom_meals_state.dart';

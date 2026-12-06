@@ -1,14 +1,14 @@
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/core/presentation/widgets/activity_card.dart';
-import 'package:opennutritracker/core/presentation/widgets/placeholder_card.dart';
-import 'package:opennutritracker/core/presentation/widgets/share_qr_dialog.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/features/add_activity/presentation/add_activity_screen.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_activity_payload.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/presentation/widgets/activity_card.dart';
+import 'package:nourish/core/presentation/widgets/placeholder_card.dart';
+import 'package:nourish/core/presentation/widgets/share_qr_dialog.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/features/add_activity/presentation/add_activity_screen.dart';
+import 'package:nourish/features/home/domain/entity/shared_activity_payload.dart';
+import 'package:nourish/generated/l10n.dart';
 
 enum _ActivityPopupMenuSelection { onCopy, onShare, onImport }
 

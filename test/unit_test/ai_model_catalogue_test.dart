@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/core/utils/ai_model_catalogue.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/ai_model_catalogue.dart';
 
 void main() {
   group('the default nobody chose', () {

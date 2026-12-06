@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/data_source/health/external_workout.dart';
+import 'package:nourish/core/data/data_source/health/external_workout.dart';
 
 /// Android-only reader for finished Health Connect exercise sessions.
 ///

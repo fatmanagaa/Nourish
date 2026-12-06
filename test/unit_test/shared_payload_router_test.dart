@@ -1,16 +1,16 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/intake_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_ingredient_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/core/utils/shared_payload_router.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_activity_payload.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_meal_payload.dart';
-import 'package:opennutritracker/features/recipes/domain/entity/shared_recipe_payload.dart';
+import 'package:nourish/core/domain/entity/intake_entity.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/entity/recipe_ingredient_entity.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/utils/shared_payload_router.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/home/domain/entity/shared_activity_payload.dart';
+import 'package:nourish/features/home/domain/entity/shared_meal_payload.dart';
+import 'package:nourish/features/recipes/domain/entity/shared_recipe_payload.dart';
 
 MealEntity _meal(String code, String name) => MealEntity(
       code: code,

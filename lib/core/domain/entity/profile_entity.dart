@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/data/dbo/profile_dbo.dart';
+import 'package:nourish/core/data/dbo/profile_dbo.dart';
 
 class ProfileEntity extends Equatable {
   final String id;

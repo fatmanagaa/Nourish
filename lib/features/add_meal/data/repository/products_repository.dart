@@ -1,13 +1,13 @@
 import 'dart:io';
 
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/utils/off_country.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/off_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/sp_food_data_source.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/scanner/data/product_not_found_exception.dart';
+import 'package:nourish/core/utils/off_country.dart';
+import 'package:nourish/features/add_meal/data/data_sources/off_data_source.dart';
+import 'package:nourish/features/add_meal/data/data_sources/sp_food_data_source.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/scanner/data/product_not_found_exception.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
 
 class ProductsRepository {

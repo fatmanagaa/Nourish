@@ -14,7 +14,7 @@
 /// an old row and a new one are the same row.
 library;
 
-import 'package:opennutritracker/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
+import 'package:nourish/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
 
 const _portionSeparator = '#';
 

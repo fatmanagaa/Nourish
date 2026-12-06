@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/user_bmi_entity.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/goal_suggestion_entity.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_goal_selection_entity.dart';
+import 'package:nourish/core/domain/entity/user_bmi_entity.dart';
+import 'package:nourish/features/onboarding/domain/entity/goal_suggestion_entity.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_goal_selection_entity.dart';
 
 void main() {
   group('a target weight was entered — it wins over BMI', () {

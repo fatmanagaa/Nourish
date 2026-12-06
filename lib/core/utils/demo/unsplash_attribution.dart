@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
 
 /// Photographer credit for one curated Unsplash photo used by the
 /// demo-data seeder (`demo_seeder.dart`). Unsplash's general License

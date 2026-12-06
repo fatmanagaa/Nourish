@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_label.dart';
+import 'package:nourish/features/add_meal/util/portion_label.dart';
 
 void main() {
   group('householdPortionLabel', () {

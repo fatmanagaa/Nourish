@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/dbo/app_theme_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/data/dbo/app_theme_dbo.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
 
 // #1126: the new `defaultToRawFoodUnits` field defaults to false so every
 // install that predates it keeps the pre-existing "prefer serving whenever

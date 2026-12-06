@@ -3,10 +3,10 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/features/add_meal/data/anthropic_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/data/model_meal_text_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_text_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/data/anthropic_meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/model_meal_text_interpreter.dart';
+import 'package:nourish/features/add_meal/domain/meal_text_interpreter.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 /// Captures the outgoing request and replays a canned reply. Nothing in this
 /// file touches the network.

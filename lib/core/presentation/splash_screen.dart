@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
 
 /// First screen shown on launch: the OpenNutriTracker logo with the spoon
 /// making a single accelerating-then-settling spin, after which it routes on

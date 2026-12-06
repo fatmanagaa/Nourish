@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/data/data_source/health/external_workout.dart';
-import 'package:opennutritracker/core/data/data_source/health/health_service.dart';
+import 'package:nourish/core/data/data_source/health/external_workout.dart';
+import 'package:nourish/core/data/data_source/health/health_service.dart';
 
 /// Repository over the platform health store.
 ///

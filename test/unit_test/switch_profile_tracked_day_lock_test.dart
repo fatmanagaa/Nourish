@@ -3,17 +3,17 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/config_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/user_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/recipe_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/tracked_day_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/switch_profile_usecase.dart';
-import 'package:opennutritracker/core/utils/secure_app_storage_provider.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
+import 'package:nourish/core/data/data_source/config_data_source.dart';
+import 'package:nourish/core/data/data_source/user_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/recipe_dbo.dart';
+import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/domain/usecase/switch_profile_usecase.dart';
+import 'package:nourish/core/utils/secure_app_storage_provider.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
 
 import '../helpers/fake_hive_db_provider.dart';
 import '../helpers/hive_test_setup.dart';

@@ -1,5 +1,5 @@
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
 
 part 'user_gender_dbo.g.dart';
 

@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/demo/demo_content.dart';
-import 'package:opennutritracker/core/utils/user_image_storage.dart';
+import 'package:nourish/core/utils/demo/demo_content.dart';
+import 'package:nourish/core/utils/user_image_storage.dart';
 import 'package:path_provider_platform_interface/path_provider_platform_interface.dart';
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 

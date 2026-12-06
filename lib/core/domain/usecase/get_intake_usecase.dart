@@ -1,9 +1,9 @@
-import 'package:opennutritracker/core/data/repository/intake_repository.dart';
-import 'package:opennutritracker/core/data/repository/recipe_repository.dart';
-import 'package:opennutritracker/core/domain/entity/intake_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/utils/calc/day_boundary_calc.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/repository/intake_repository.dart';
+import 'package:nourish/core/data/repository/recipe_repository.dart';
+import 'package:nourish/core/domain/entity/intake_entity.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 class GetIntakeUsecase {
   final IntakeRepository _intakeRepository;

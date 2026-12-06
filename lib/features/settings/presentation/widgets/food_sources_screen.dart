@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/add_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/off_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/off_const.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// Settings → Food databases: lets the user pick which food databases the

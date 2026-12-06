@@ -3,11 +3,11 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/repository/recipe_repository.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/save_recipe_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/import_recipes_json_usecase.dart';
+import 'package:nourish/core/data/repository/recipe_repository.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
+import 'package:nourish/core/domain/usecase/save_recipe_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/import_recipes_json_usecase.dart';
 
 // #1139: driving importFromPickedFile end to end against the real
 // SaveRecipeUseCase pins the wire that the parse-side tests can't reach —

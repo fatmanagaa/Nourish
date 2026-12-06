@@ -2,11 +2,11 @@ import 'dart:ui' show Locale, PlatformDispatcher;
 
 import 'package:flutter/widgets.dart' show basicLocaleListResolution;
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/l10n/app_locales.dart';
-import 'package:opennutritracker/core/utils/notification_service.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/l10n/app_locales.dart';
+import 'package:nourish/core/utils/notification_service.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The one path that schedules or cancels the daily reminder, so that a
 /// background refresh and the Settings switch cannot interleave.

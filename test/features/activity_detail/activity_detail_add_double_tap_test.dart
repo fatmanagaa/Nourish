@@ -2,10 +2,10 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/features/activity_detail/presentation/bloc/activity_detail_bloc.dart';
-import 'package:opennutritracker/features/activity_detail/presentation/widget/activity_detail_bottom_sheet.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/features/activity_detail/presentation/bloc/activity_detail_bloc.dart';
+import 'package:nourish/features/activity_detail/presentation/widget/activity_detail_bottom_sheet.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 import '../../fixture/physical_activity_entity_fixtures.dart';

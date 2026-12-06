@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_photo_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/features/add_meal/domain/meal_photo_interpreter.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 /// Reads a photograph of a meal with a model and returns the foods it can
 /// identify, so the existing search can resolve each one against Open Food

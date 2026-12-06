@@ -2,16 +2,16 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/dbo/intake_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_type_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_nutriments_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/recipe_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/recipe_ingredient_dbo.dart';
-import 'package:opennutritracker/core/utils/csv_data_exporter.dart';
-import 'package:opennutritracker/core/utils/off_micronutrient_repair.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/core/data/dbo/intake_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_type_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_nutriments_dbo.dart';
+import 'package:nourish/core/data/dbo/recipe_dbo.dart';
+import 'package:nourish/core/data/dbo/recipe_ingredient_dbo.dart';
+import 'package:nourish/core/utils/csv_data_exporter.dart';
+import 'package:nourish/core/utils/off_micronutrient_repair.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
 
 import '../helpers/fake_hive_db_provider.dart';
 import '../helpers/hive_test_setup.dart';

@@ -2,9 +2,9 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/utils/ai_model_catalogue.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/core/utils/ai_model_catalogue.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 /// Asks Claude directly, over the Messages API, for a list of food items.
 ///

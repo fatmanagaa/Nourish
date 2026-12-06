@@ -1,12 +1,12 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/add_meal/util/backend_title.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_relevance_ranker.dart';
-import 'package:opennutritracker/features/add_meal/util/resolver_relevance.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/util/backend_title.dart';
+import 'package:nourish/features/add_meal/util/meal_relevance_ranker.dart';
+import 'package:nourish/features/add_meal/util/resolver_relevance.dart';
 
 import '../fixture/backend_sibling_fixtures.dart';
 

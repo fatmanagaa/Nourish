@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/serving_label_localizer.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/serving_label_localizer.dart';
+import 'package:nourish/generated/l10n.dart';
 
 void main() {
   group('localizeServingLabel', () {

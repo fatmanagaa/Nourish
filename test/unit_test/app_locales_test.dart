@@ -1,8 +1,8 @@
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/l10n/app_locales.dart';
-import 'package:opennutritracker/core/l10n/shipped_locales.dart';
+import 'package:nourish/core/l10n/app_locales.dart';
+import 'package:nourish/core/l10n/shipped_locales.dart';
 
 /// `appLocales` is what keeps a language that is present in `lib/l10n/` but
 /// not yet shipped from being resolved for a matching device — including a

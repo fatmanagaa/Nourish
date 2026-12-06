@@ -1,14 +1,14 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/data_source/remote_search_cache_data_source.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/add_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/add_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_kcal_goal_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_macro_goal_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_tracked_day_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/set_day_boundary_usecase.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:nourish/core/data/data_source/remote_search_cache_data_source.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_kcal_goal_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_macro_goal_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_tracked_day_usecase.dart';
+import 'package:nourish/core/domain/usecase/set_day_boundary_usecase.dart';
+import 'package:nourish/features/settings/presentation/bloc/settings_bloc.dart';
 
 class _FakeAddTrackedDayUsecase extends Fake implements AddTrackedDayUsecase {
   final bool existing;

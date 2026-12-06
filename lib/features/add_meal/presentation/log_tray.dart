@@ -1,11 +1,11 @@
 import 'package:flutter/widgets.dart';
-import 'package:opennutritracker/core/utils/energy_display.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_label.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_unit.dart';
-import 'package:opennutritracker/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
-import 'package:opennutritracker/features/meal_detail/util/meal_quantity_converter.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/energy_display.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/util/portion_label.dart';
+import 'package:nourish/features/add_meal/util/portion_unit.dart';
+import 'package:nourish/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
+import 'package:nourish/features/meal_detail/util/meal_quantity_converter.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// One food waiting on the add-food screen's "To log" list.
 ///

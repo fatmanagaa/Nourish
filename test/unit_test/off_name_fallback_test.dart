@@ -1,15 +1,15 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/data_source/remote_search_cache_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/supported_language.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/off_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/sp_food_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_response_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/repository/products_repository.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/meal_detail/util/hydrate_off_meal.dart';
+import 'package:nourish/core/data/data_source/remote_search_cache_data_source.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/supported_language.dart';
+import 'package:nourish/features/add_meal/data/data_sources/off_data_source.dart';
+import 'package:nourish/features/add_meal/data/data_sources/sp_food_data_source.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_response_dto.dart';
+import 'package:nourish/features/add_meal/data/repository/products_repository.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/meal_detail/util/hydrate_off_meal.dart';
 
 /// #1475: in an English UI, the Open Food Facts bread a German UI names
 /// "Vollkornbrot" was added from Recent as "pâine integrala cu secară".

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/data/dbo/calories_profile_dbo.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/dbo/calories_profile_dbo.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Optional calorie-reference profile for non-binary users. Decouples self
 /// identification (`UserGenderEntity`) from the formula reference used in

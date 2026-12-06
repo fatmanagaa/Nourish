@@ -1,10 +1,10 @@
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/user_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/tracked_day_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/user_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/data_source/user_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_dbo.dart';
+import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
+import 'package:nourish/core/data/dbo/user_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 /// A [HiveDBProvider] that points the per-profile box getters at a
 /// *specific* profile's boxes rather than the active one. It lets the

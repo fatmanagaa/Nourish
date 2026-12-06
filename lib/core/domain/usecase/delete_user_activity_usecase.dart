@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/data/repository/user_activity_repository.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/data/repository/user_activity_repository.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
 
 class DeleteUserActivityUsecase {
   final UserActivityRepository _userActivityRepository;

@@ -1,8 +1,8 @@
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 // Re-exported so a caller that only cares about the text path still has one
 // import, even though the failure type is now shared with the photo path.
-export 'package:opennutritracker/features/add_meal/domain/meal_interpreter_exception.dart';
+export 'package:nourish/features/add_meal/domain/meal_interpreter_exception.dart';
 
 /// Turns a free-text meal description into items the existing food search
 /// can resolve.

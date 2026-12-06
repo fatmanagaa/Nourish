@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/health_sync_screen.dart'
+import 'package:nourish/features/settings/presentation/widgets/health_sync_screen.dart'
     show healthPlatformName, healthStoreReadsBodyFat;
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Says what the health import will read, and what for, before the platform is
 /// ever asked for permission (#926).

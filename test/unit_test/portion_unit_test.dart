@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_unit.dart';
+import 'package:nourish/features/add_meal/util/portion_unit.dart';
 
 void main() {
   group('portion units never reach storage (#864)', () {

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_picker_bounds.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_picker_bounds.dart';
 
 void main() {
   group('profile picker bounds', () {

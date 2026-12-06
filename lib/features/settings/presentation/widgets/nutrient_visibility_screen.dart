@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/add_config_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/reload_diary_and_trends.dart';
-import 'package:opennutritracker/features/diary/presentation/widgets/daily_nutrient_panel.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/reload_diary_and_trends.dart';
+import 'package:nourish/features/diary/presentation/widgets/daily_nutrient_panel.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// A small sub-screen inside Settings → Nutrients that lets the user pick
 /// which nutrients should appear on the daily nutrient panel. State is

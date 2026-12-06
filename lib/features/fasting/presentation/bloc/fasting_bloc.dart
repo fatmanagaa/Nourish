@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/entity/fasting_session_entity.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/acknowledge_fasting_warning_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/cancel_fasting_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/complete_fasting_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/get_active_fasting_session_usecase.dart';
-import 'package:opennutritracker/features/fasting/domain/usecase/start_fasting_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/features/fasting/domain/entity/fasting_session_entity.dart';
+import 'package:nourish/features/fasting/domain/usecase/acknowledge_fasting_warning_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/cancel_fasting_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/complete_fasting_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/get_active_fasting_session_usecase.dart';
+import 'package:nourish/features/fasting/domain/usecase/start_fasting_usecase.dart';
 
 // TODO(#84 follow-up): optional local notification when the timer reaches its
 // target. The existing `NotificationService` is wired to flutter_local_notifications;

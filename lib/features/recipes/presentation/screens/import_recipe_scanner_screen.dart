@@ -3,12 +3,12 @@ import 'dart:async';
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
-import 'package:opennutritracker/core/domain/usecase/save_recipe_usecase.dart';
-import 'package:opennutritracker/core/presentation/scanner_orientation_mixin.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/recipes/domain/entity/shared_recipe_payload.dart';
-import 'package:opennutritracker/features/recipes/presentation/bloc/recipes_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/usecase/save_recipe_usecase.dart';
+import 'package:nourish/core/presentation/scanner_orientation_mixin.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/recipes/domain/entity/shared_recipe_payload.dart';
+import 'package:nourish/features/recipes/presentation/bloc/recipes_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class ImportRecipeScannerArguments {
   /// QR text already captured by the standard barcode scanner. When set,

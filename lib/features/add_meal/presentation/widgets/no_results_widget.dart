@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/presentation/widgets/empty_hint.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/widgets/empty_hint.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class NoResultsWidget extends StatelessWidget {
   final VoidCallback? onScanBarcode;

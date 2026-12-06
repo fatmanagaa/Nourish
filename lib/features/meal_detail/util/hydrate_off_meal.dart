@@ -1,7 +1,7 @@
-import 'package:opennutritracker/core/data/data_source/remote_search_cache_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/features/add_meal/data/repository/products_repository.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/data_source/remote_search_cache_data_source.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/features/add_meal/data/repository/products_repository.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 /// The full Open Food Facts record behind a thin search hit, or null when
 /// there is nothing to fetch.

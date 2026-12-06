@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/repository/profile_repository.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
+import 'package:nourish/core/data/repository/profile_repository.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/utils/id_generator.dart';
 
 class CreateProfileUsecase {
   final ProfileRepository _profileRepository;

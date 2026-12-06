@@ -1,8 +1,8 @@
 import 'dart:typed_data';
 
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
-export 'package:opennutritracker/features/add_meal/domain/meal_interpreter_exception.dart';
+export 'package:nourish/features/add_meal/domain/meal_interpreter_exception.dart';
 
 /// A photo ready to send: the encoded bytes and the media type describing
 /// them.

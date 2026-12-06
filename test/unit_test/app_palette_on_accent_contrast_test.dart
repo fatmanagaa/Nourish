@@ -2,8 +2,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/styles/accent_colors.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/accent_colors.dart';
+import 'package:nourish/core/styles/app_palette.dart';
 
 /// WCAG 2.x contrast ratio, computed here rather than borrowed from the code
 /// under test so the test checks the formula, not itself.

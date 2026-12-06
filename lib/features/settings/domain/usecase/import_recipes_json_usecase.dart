@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:file_picker/file_picker.dart';
-import 'package:opennutritracker/core/domain/usecase/save_recipe_usecase.dart';
-import 'package:opennutritracker/core/utils/json_recipe_importer.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/import_data_usecase.dart'
+import 'package:nourish/core/domain/usecase/save_recipe_usecase.dart';
+import 'package:nourish/core/utils/json_recipe_importer.dart';
+import 'package:nourish/features/settings/domain/usecase/import_data_usecase.dart'
     show PickImportFile;
 
 class ImportRecipesJsonResult {

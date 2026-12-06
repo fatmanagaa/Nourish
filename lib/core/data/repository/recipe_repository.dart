@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/data_source/recipe_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/recipe_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/data/data_source/recipe_data_source.dart';
+import 'package:nourish/core/data/dbo/recipe_dbo.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
 
 class RecipeRepository {
   final RecipeDataSource _dataSource;

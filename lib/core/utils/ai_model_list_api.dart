@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/utils/plaintext_destination_guard.dart';
+import 'package:nourish/core/utils/plaintext_destination_guard.dart';
 
 /// How long the app waits for a server to say what it has.
 ///

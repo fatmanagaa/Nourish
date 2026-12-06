@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Shared orientation behaviour for the barcode-scanner screens (issue #165).
 ///

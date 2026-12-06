@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/domain/entity/meal_pattern_entity.dart';
-import 'package:opennutritracker/core/utils/meal_type_suggester.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/domain/entity/meal_pattern_entity.dart';
+import 'package:nourish/core/utils/meal_type_suggester.dart';
 
 // Lock the time-of-day → meal-type ranges so a future tweak to the mapping
 // trips a failing test instead of silently changing the default. The named

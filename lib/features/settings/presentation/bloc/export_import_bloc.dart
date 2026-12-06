@@ -1,16 +1,16 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/features/settings/domain/export_import_failure.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/download_sample_csv_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/download_sample_json_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/export_data_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/import_data_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/import_meals_csv_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/import_meals_json_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/import_recipes_csv_usecase.dart';
-import 'package:opennutritracker/features/settings/domain/usecase/import_recipes_json_usecase.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:nourish/features/settings/domain/export_import_failure.dart';
+import 'package:nourish/features/settings/domain/usecase/download_sample_csv_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/download_sample_json_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/export_data_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/import_data_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/import_meals_csv_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/import_meals_json_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/import_recipes_csv_usecase.dart';
+import 'package:nourish/features/settings/domain/usecase/import_recipes_json_usecase.dart';
+import 'package:nourish/features/settings/presentation/bloc/settings_bloc.dart';
 
 part 'export_import_event.dart';
 

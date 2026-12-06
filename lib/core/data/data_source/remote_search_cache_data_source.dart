@@ -2,9 +2,9 @@ import 'dart:io';
 
 import 'package:collection/collection.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/supported_language.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/supported_language.dart';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 
 /// Local cache of remote meal lookups (Open Food Facts AND Supabase FDC).

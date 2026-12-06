@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/utils/supported_language.dart';
+import 'package:nourish/core/utils/supported_language.dart';
 
 /// Constants for the Supabase multi-source food backend.
 ///

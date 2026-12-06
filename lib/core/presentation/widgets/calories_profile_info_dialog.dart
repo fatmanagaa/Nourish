@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class CaloriesProfileInfoDialog extends StatefulWidget {
   final CaloriesProfileEntity initialProfile;

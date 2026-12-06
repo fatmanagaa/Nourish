@@ -1,5 +1,5 @@
-import 'package:opennutritracker/features/fasting/data/repository/fasting_repository.dart';
-import 'package:opennutritracker/features/fasting/domain/entity/fasting_session_entity.dart';
+import 'package:nourish/features/fasting/data/repository/fasting_repository.dart';
+import 'package:nourish/features/fasting/domain/entity/fasting_session_entity.dart';
 
 /// Records a neutral, unjudged end to the session. The framing is deliberate:
 /// there is no "broken streak" concept, no "fast ended early" copy, and no

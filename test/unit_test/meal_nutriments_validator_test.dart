@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/fdc/fdc_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/fdc/fdc_food_nutriment_dto.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/data/dto/fdc/fdc_const.dart';
+import 'package:nourish/features/add_meal/data/dto/fdc/fdc_food_nutriment_dto.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
 
 /// Validator for the three per-field physical-plausibility rules from
 /// issue #222. The reporter described an apple-with-fibre-bigger-than-its-

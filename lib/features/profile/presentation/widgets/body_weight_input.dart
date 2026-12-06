@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/utils/bounds/validator.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/utils/bounds/validator.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// A body-weight text input that adapts to the user's chosen unit and always
 /// reports a kilogram value upward. For kg and lb it shows a single field; for

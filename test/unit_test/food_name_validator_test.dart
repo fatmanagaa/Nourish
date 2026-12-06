@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/food_name_validator.dart';
+import 'package:nourish/core/utils/food_name_validator.dart';
 
 void main() {
   group('FoodNameValidator', () {

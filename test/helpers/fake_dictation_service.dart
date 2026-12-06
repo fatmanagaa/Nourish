@@ -1,4 +1,4 @@
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_service.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_service.dart';
 
 /// Stands in for the platform recognizer. The test drives each segment.
 class FakeDictationService implements DictationService {

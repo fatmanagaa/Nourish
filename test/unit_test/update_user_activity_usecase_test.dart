@@ -1,16 +1,16 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/user_activity_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/user_activity_dbo.dart';
-import 'package:opennutritracker/core/data/data_source/user_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/physical_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/user_dbo.dart';
-import 'package:opennutritracker/core/data/repository/user_activity_repository.dart';
-import 'package:opennutritracker/core/data/repository/user_repository.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_user_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/update_user_activity_usecase.dart';
-import 'package:opennutritracker/core/utils/calc/met_calc.dart';
+import 'package:nourish/core/data/data_source/user_activity_data_source.dart';
+import 'package:nourish/core/data/data_source/user_activity_dbo.dart';
+import 'package:nourish/core/data/data_source/user_data_source.dart';
+import 'package:nourish/core/data/dbo/physical_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/user_dbo.dart';
+import 'package:nourish/core/data/repository/user_activity_repository.dart';
+import 'package:nourish/core/data/repository/user_repository.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
+import 'package:nourish/core/domain/usecase/update_user_activity_usecase.dart';
+import 'package:nourish/core/utils/calc/met_calc.dart';
 
 import '../fixture/user_entity_fixtures.dart';
 import '../helpers/fake_hive_db_provider.dart';

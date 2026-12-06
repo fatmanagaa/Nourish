@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/off_const.dart';
-import 'package:opennutritracker/core/utils/supported_language.dart';
+import 'package:nourish/core/utils/off_const.dart';
+import 'package:nourish/core/utils/supported_language.dart';
 
 /// Pins what a request to Open Food Facts carries about the user's locale.
 ///

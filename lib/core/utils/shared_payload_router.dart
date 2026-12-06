@@ -1,6 +1,6 @@
-import 'package:opennutritracker/features/home/domain/entity/shared_activity_payload.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_meal_payload.dart';
-import 'package:opennutritracker/features/recipes/domain/entity/shared_recipe_payload.dart';
+import 'package:nourish/features/home/domain/entity/shared_activity_payload.dart';
+import 'package:nourish/features/home/domain/entity/shared_meal_payload.dart';
+import 'package:nourish/features/recipes/domain/entity/shared_recipe_payload.dart';
 
 enum SharedPayloadKind { meal, activity, recipe }
 

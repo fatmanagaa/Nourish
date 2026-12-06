@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_transcript.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_transcript.dart';
 
 void main() {
   test('partials replace each other and a final commits the segment', () {

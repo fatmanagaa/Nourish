@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/presentation/widgets/section_group.dart';
-import 'package:opennutritracker/core/presentation/ai_assist_summary.dart';
-import 'package:opennutritracker/core/presentation/widgets/badged_title.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/run_ai_endpoint_probe_usecase.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/ai_assist_dialog.dart';
-import 'package:opennutritracker/core/styles/accent_colors.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/off_const.dart';
-import 'package:opennutritracker/core/utils/theme_mode_provider.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/presentation/widgets/section_group.dart';
+import 'package:nourish/core/presentation/ai_assist_summary.dart';
+import 'package:nourish/core/presentation/widgets/badged_title.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/domain/usecase/run_ai_endpoint_probe_usecase.dart';
+import 'package:nourish/features/settings/presentation/widgets/ai_assist_dialog.dart';
+import 'package:nourish/core/styles/accent_colors.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/off_const.dart';
+import 'package:nourish/core/utils/theme_mode_provider.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 /// Onboarding "Other options" page: app theme, the food databases used by

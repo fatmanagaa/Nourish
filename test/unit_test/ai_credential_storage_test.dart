@@ -4,9 +4,9 @@ import 'dart:convert';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/data/meal_items_api_factory.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/data/meal_items_api_factory.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
 
 /// Records the URL a request went to and answers with one empty tool call,
 /// enough for the chat-completions client to parse.

@@ -1,13 +1,13 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/off_country.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/off_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/sp_food_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_nutriments_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_word_response_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/repository/products_repository.dart';
+import 'package:nourish/core/utils/off_country.dart';
+import 'package:nourish/features/add_meal/data/data_sources/off_data_source.dart';
+import 'package:nourish/features/add_meal/data/data_sources/sp_food_data_source.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_nutriments_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_word_response_dto.dart';
+import 'package:nourish/features/add_meal/data/repository/products_repository.dart';
 
 // Builds a plausible product so it survives the consistency filter. The name
 // carries the relevance position so assertions can read the final order back.

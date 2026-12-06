@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/calc/calendar_day_calc.dart';
+import 'package:nourish/core/utils/calc/calendar_day_calc.dart';
 
 // #1207: the weight-trend chart maps one calendar day to one x unit, so
 // day arithmetic must not depend on how many hours a day actually had.

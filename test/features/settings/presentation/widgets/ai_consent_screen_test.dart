@@ -4,9 +4,9 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/ai_consent_screen.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/settings/presentation/widgets/ai_consent_screen.dart';
+import 'package:nourish/generated/l10n.dart';
 
 import '../../../../helpers/test_l10n.dart';
 

@@ -4,13 +4,13 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/data/meal_items_api_factory.dart';
-import 'package:opennutritracker/features/add_meal/data/model_meal_photo_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/data/model_meal_text_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_photo_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_photo_encoder.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/data/meal_items_api_factory.dart';
+import 'package:nourish/features/add_meal/data/model_meal_photo_interpreter.dart';
+import 'package:nourish/features/add_meal/data/model_meal_text_interpreter.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/features/add_meal/domain/meal_photo_interpreter.dart';
+import 'package:nourish/features/add_meal/util/meal_photo_encoder.dart';
 import 'package:path_provider/path_provider.dart';
 
 /// A meal line to probe a text endpoint with.

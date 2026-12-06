@@ -2,16 +2,16 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/l10n/app_locales.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/utils/app_locale_service.dart';
-import 'package:opennutritracker/core/utils/app_locale_sync.dart';
-import 'package:opennutritracker/core/utils/demo/demo_seeder.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/logger_config.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/tip_jar_cubit.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/main.dart';
+import 'package:nourish/core/l10n/app_locales.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/utils/app_locale_service.dart';
+import 'package:nourish/core/utils/app_locale_sync.dart';
+import 'package:nourish/core/utils/demo/demo_seeder.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/logger_config.dart';
+import 'package:nourish/features/settings/presentation/bloc/tip_jar_cubit.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/main.dart';
 
 /// Dev-only entry point: wipes the active profile and reseeds it with
 /// realistic demo data (user, a year of meals and activities, weight/water

@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/presentation/storage_recovery_app.dart';
+import 'package:nourish/core/presentation/storage_recovery_app.dart';
 
 void main() {
   testWidgets('preserves the error code and retries bootstrap safely', (

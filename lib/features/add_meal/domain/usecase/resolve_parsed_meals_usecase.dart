@@ -1,10 +1,10 @@
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/search_products_usecase.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_relevance_ranker.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_unit.dart';
-import 'package:opennutritracker/features/add_meal/util/resolver_relevance.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/usecase/search_products_usecase.dart';
+import 'package:nourish/features/add_meal/util/meal_relevance_ranker.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/util/portion_unit.dart';
+import 'package:nourish/features/add_meal/util/resolver_relevance.dart';
 
 /// Below this the top candidate is a guess rather than an answer, and the
 /// review screen (#602) should say so instead of presenting it as settled.

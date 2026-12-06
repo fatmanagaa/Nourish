@@ -3,9 +3,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/url_const.dart';
-import 'package:opennutritracker/features/onboarding/presentation/onboarding_intro_page_body.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/url_const.dart';
+import 'package:nourish/features/onboarding/presentation/onboarding_intro_page_body.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 import '../../../helpers/test_l10n.dart';

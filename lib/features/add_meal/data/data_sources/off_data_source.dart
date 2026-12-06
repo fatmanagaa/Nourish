@@ -2,15 +2,15 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/utils/app_const.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/off_const.dart';
-import 'package:opennutritracker/core/utils/ont_http_client.dart';
-import 'package:opennutritracker/core/utils/retry_util.dart';
-import 'package:opennutritracker/core/utils/supported_language.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_response_dto.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_word_response_dto.dart';
-import 'package:opennutritracker/features/scanner/data/product_not_found_exception.dart';
+import 'package:nourish/core/utils/app_const.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/off_const.dart';
+import 'package:nourish/core/utils/ont_http_client.dart';
+import 'package:nourish/core/utils/retry_util.dart';
+import 'package:nourish/core/utils/supported_language.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_response_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_word_response_dto.dart';
+import 'package:nourish/features/scanner/data/product_not_found_exception.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
 
 class OFFDataSource {

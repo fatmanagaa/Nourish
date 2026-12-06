@@ -23,7 +23,7 @@
 /// the failure this whole issue exists to stop.
 library;
 
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
 
 /// A parenthetical: "1 cup (8 fl oz)".
 final _parenthetical = RegExp(r'\([^)]*\)');

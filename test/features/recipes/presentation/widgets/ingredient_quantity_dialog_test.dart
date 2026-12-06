@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/recipes/presentation/widgets/ingredient_quantity_dialog.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/recipes/presentation/widgets/ingredient_quantity_dialog.dart';
+import 'package:nourish/generated/l10n.dart';
 
 MealEntity _solidMeal() => MealEntity(
       code: 'flour',

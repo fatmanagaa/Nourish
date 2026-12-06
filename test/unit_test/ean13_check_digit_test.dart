@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/barcode_validator.dart';
+import 'package:nourish/core/utils/barcode_validator.dart';
 
 void main() {
   group('isEan13CheckDigitValid', () {

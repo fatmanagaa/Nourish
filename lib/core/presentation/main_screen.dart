@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/presentation/widgets/add_item_bottom_sheet.dart';
-import 'package:opennutritracker/core/presentation/widgets/demo_mode_banner.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/utils/health_rationale_service.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/meal_type_suggester.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/features/diary/diary_page.dart';
-import 'package:opennutritracker/core/presentation/widgets/home_appbar.dart';
-import 'package:opennutritracker/features/home/home_page.dart';
-import 'package:opennutritracker/core/presentation/widgets/main_appbar.dart';
-import 'package:opennutritracker/features/profile/profile_page.dart';
-import 'package:opennutritracker/features/trends/presentation/trends_page.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/presentation/widgets/add_item_bottom_sheet.dart';
+import 'package:nourish/core/presentation/widgets/demo_mode_banner.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/utils/health_rationale_service.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/meal_type_suggester.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/features/diary/diary_page.dart';
+import 'package:nourish/core/presentation/widgets/home_appbar.dart';
+import 'package:nourish/features/home/home_page.dart';
+import 'package:nourish/core/presentation/widgets/main_appbar.dart';
+import 'package:nourish/features/profile/profile_page.dart';
+import 'package:nourish/features/trends/presentation/trends_page.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});

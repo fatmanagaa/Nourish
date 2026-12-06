@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/custom_activity_template_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/custom_activity_template_dbo.dart';
-import 'package:opennutritracker/core/data/repository/custom_activity_template_repository.dart';
-import 'package:opennutritracker/core/domain/entity/custom_activity_template_entity.dart';
+import 'package:nourish/core/data/data_source/custom_activity_template_data_source.dart';
+import 'package:nourish/core/data/data_source/custom_activity_template_dbo.dart';
+import 'package:nourish/core/data/repository/custom_activity_template_repository.dart';
+import 'package:nourish/core/domain/entity/custom_activity_template_entity.dart';
 
 import '../helpers/hive_test_setup.dart';
 import '../helpers/fake_hive_db_provider.dart';

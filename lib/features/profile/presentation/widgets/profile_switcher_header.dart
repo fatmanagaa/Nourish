@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/usecase/get_profiles_usecase.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_display_name.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/profile_avatar.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/profile_switcher_sheet.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/usecase/get_profiles_usecase.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_display_name.dart';
+import 'package:nourish/features/profile/presentation/widgets/profile_avatar.dart';
+import 'package:nourish/features/profile/presentation/widgets/profile_switcher_sheet.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Tappable header at the top of the Profile tab showing who is active
 /// and opening the switcher sheet. Not `const` — the active profile may

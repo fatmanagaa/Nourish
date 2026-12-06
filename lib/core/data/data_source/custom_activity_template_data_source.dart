@@ -1,8 +1,8 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/data_source/box_upsert.dart';
-import 'package:opennutritracker/core/data/data_source/custom_activity_template_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/data_source/box_upsert.dart';
+import 'package:nourish/core/data/data_source/custom_activity_template_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 /// Hive-backed store for [CustomActivityTemplateDBO] entries used by the
 /// Custom activity flow (#70 follow-up).

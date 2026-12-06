@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
-import 'package:opennutritracker/core/presentation/widgets/badged_title.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
+import 'package:nourish/core/presentation/widgets/app_card.dart';
+import 'package:nourish/core/presentation/widgets/badged_title.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
 
 // The building blocks of a Settings-style screen: muted category headers
 // over cards of rows. Shared by the Settings screen and the Support page so

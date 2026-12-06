@@ -3,13 +3,13 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/core/utils/ai_model_catalogue.dart';
-import 'package:opennutritracker/features/add_meal/data/anthropic_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/data/meal_items_api_factory.dart';
-import 'package:opennutritracker/features/add_meal/data/openai_compatible_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/data/openai_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/ai_model_catalogue.dart';
+import 'package:nourish/features/add_meal/data/anthropic_meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/meal_items_api_factory.dart';
+import 'package:nourish/features/add_meal/data/openai_compatible_meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/openai_meal_items_api.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
 
 /// Records where a request actually went. Everything else in this suite
 /// checks a shape; this checks a destination.

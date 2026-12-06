@@ -1,6 +1,6 @@
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_text_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/features/add_meal/domain/meal_text_interpreter.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 /// Reads a free-text meal line with a model, and returns only what the food
 /// search needs: a query per item, plus a quantity when the user stated one.

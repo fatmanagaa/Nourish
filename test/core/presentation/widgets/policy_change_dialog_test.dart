@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/presentation/widgets/policy_change_dialog.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/widgets/policy_change_dialog.dart';
+import 'package:nourish/generated/l10n.dart';
 
 import '../../../helpers/test_l10n.dart';
 

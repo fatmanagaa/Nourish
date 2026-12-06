@@ -27,10 +27,10 @@
 // PDF. Where a single age band is used the comment names the cohort the
 // figure was drawn from.
 
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/features/diary/presentation/widgets/daily_nutrient_panel.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/features/diary/presentation/widgets/daily_nutrient_panel.dart';
 
 /// A single reference-intake row returned from [getReferenceFor]. The value
 /// is already in the unit the panel uses for that nutrient — grams for

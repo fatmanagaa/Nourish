@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/presentation/widgets/error_dialog.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/features/activity_detail/activity_detail_screen.dart';
-import 'package:opennutritracker/features/add_activity/presentation/bloc/activities_bloc.dart';
-import 'package:opennutritracker/features/add_activity/presentation/bloc/recent_activities_bloc.dart';
-import 'package:opennutritracker/features/add_activity/presentation/widgets/activity_item_card.dart';
-import 'package:opennutritracker/features/add_activity/presentation/widgets/quick_add_activity_bottom_sheet.dart';
-import 'package:opennutritracker/features/add_meal/presentation/widgets/no_results_widget.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/presentation/widgets/error_dialog.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/features/activity_detail/activity_detail_screen.dart';
+import 'package:nourish/features/add_activity/presentation/bloc/activities_bloc.dart';
+import 'package:nourish/features/add_activity/presentation/bloc/recent_activities_bloc.dart';
+import 'package:nourish/features/add_activity/presentation/widgets/activity_item_card.dart';
+import 'package:nourish/features/add_activity/presentation/widgets/quick_add_activity_bottom_sheet.dart';
+import 'package:nourish/features/add_meal/presentation/widgets/no_results_widget.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class AddActivityScreen extends StatefulWidget {
   const AddActivityScreen({super.key});

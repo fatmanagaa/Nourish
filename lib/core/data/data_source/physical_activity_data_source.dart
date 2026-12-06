@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/data/dbo/physical_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/physical_activity_dbo.dart';
 
 /// Selection of physical activities from the
 /// '2024 Adult Compendium of Physical Activities'

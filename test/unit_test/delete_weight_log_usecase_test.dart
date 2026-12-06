@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
-import 'package:opennutritracker/core/data/data_source/weight_log_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/weight_log_dbo.dart';
-import 'package:opennutritracker/core/data/repository/weight_log_repository.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/delete_weight_log_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_weight_log_usecase.dart';
+import 'package:nourish/core/data/data_source/weight_log_data_source.dart';
+import 'package:nourish/core/data/dbo/weight_log_dbo.dart';
+import 'package:nourish/core/data/repository/weight_log_repository.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/core/domain/usecase/delete_weight_log_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_weight_log_usecase.dart';
 
 import '../helpers/fake_hive_db_provider.dart';
 import '../helpers/hive_test_setup.dart';

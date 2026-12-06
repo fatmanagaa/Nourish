@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/app_palette.dart';
 
 class DefaultMealImage extends StatelessWidget {
   const DefaultMealImage({super.key});

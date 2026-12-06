@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_display_format.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_display_format.dart';
 
 void main() {
   group('formatProfileWeight', () {

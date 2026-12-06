@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/data/data_source/health/external_workout.dart';
+import 'package:nourish/core/data/data_source/health/external_workout.dart';
 
 /// The app's whole surface onto the platform health store — Health Connect
 /// on Android, Apple Health on iOS.

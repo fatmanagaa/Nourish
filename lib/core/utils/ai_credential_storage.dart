@@ -1,6 +1,6 @@
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
-import 'package:opennutritracker/core/utils/gemini_endpoint.dart';
-import 'package:opennutritracker/core/utils/secure_app_storage_provider.dart';
+import 'package:nourish/core/utils/gemini_endpoint.dart';
+import 'package:nourish/core/utils/secure_app_storage_provider.dart';
 import 'package:synchronized/synchronized.dart';
 
 /// A model provider the user can point the AI features at.

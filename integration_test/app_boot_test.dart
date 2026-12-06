@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:introduction_screen/introduction_screen.dart';
-import 'package:opennutritracker/features/onboarding/onboarding_screen.dart';
-import 'package:opennutritracker/features/onboarding/presentation/onboarding_intro_page_body.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/main.dart' as app;
+import 'package:nourish/features/onboarding/onboarding_screen.dart';
+import 'package:nourish/features/onboarding/presentation/onboarding_intro_page_body.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/main.dart' as app;
 
 /// Single-boot smoke for the whole first-run path. Everything here shares
 /// one `app.main()` deliberately: `initLocator()` registers its GetIt

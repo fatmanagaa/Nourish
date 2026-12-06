@@ -2,21 +2,21 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:opennutritracker/core/data/data_source/custom_activity_template_dbo.dart';
-import 'package:opennutritracker/core/data/data_source/user_activity_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/favourite_meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/fasting_session_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/intake_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/profile_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/recipe_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/tracked_day_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/user_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/water_intake_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/weight_log_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_storage_integrity_exception.dart';
-import 'package:opennutritracker/hive_registrar.g.dart';
+import 'package:nourish/core/data/data_source/custom_activity_template_dbo.dart';
+import 'package:nourish/core/data/data_source/user_activity_dbo.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/data/dbo/favourite_meal_dbo.dart';
+import 'package:nourish/core/data/dbo/fasting_session_dbo.dart';
+import 'package:nourish/core/data/dbo/intake_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/profile_dbo.dart';
+import 'package:nourish/core/data/dbo/recipe_dbo.dart';
+import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
+import 'package:nourish/core/data/dbo/user_dbo.dart';
+import 'package:nourish/core/data/dbo/water_intake_dbo.dart';
+import 'package:nourish/core/data/dbo/weight_log_dbo.dart';
+import 'package:nourish/core/utils/hive_storage_integrity_exception.dart';
+import 'package:nourish/hive_registrar.g.dart';
 
 /// Owns every Hive box the app uses.
 ///

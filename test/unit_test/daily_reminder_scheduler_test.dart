@@ -4,13 +4,13 @@ import 'dart:ui';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/utils/daily_reminder_scheduler.dart';
-import 'package:opennutritracker/core/utils/locale_provider.dart';
-import 'package:opennutritracker/core/utils/notification_service.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/utils/daily_reminder_scheduler.dart';
+import 'package:nourish/core/utils/locale_provider.dart';
+import 'package:nourish/core/utils/notification_service.dart';
+import 'package:nourish/generated/l10n.dart';
 
 import '../helpers/fake_notification_platform.dart';
 

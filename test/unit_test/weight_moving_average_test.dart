@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
-import 'package:opennutritracker/core/utils/calc/weight_moving_average.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/core/utils/calc/weight_moving_average.dart';
 
 // #1119: rolling-mean smoothing for the weight-trend chart. The user's
 // week-over-week direction is what a rolling average is supposed to make

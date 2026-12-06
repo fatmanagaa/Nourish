@@ -1,8 +1,8 @@
 import 'dart:math';
 
-import 'package:opennutritracker/core/domain/entity/user_bmi_entity.dart';
-import 'package:opennutritracker/core/utils/calc/bmi_calc.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_goal_selection_entity.dart';
+import 'package:nourish/core/domain/entity/user_bmi_entity.dart';
+import 'package:nourish/core/utils/calc/bmi_calc.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_goal_selection_entity.dart';
 
 /// What the suggestion was derived from, so the goal page can state its
 /// reasoning.

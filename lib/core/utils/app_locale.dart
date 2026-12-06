@@ -3,8 +3,8 @@ import 'dart:ui' show Locale, PlatformDispatcher;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show basicLocaleListResolution;
-import 'package:opennutritracker/core/l10n/app_locales.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/l10n/app_locales.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The locale the app is being read in, for code that runs outside the
 /// widget tree — data sources and entity factories that decide which

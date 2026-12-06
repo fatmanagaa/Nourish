@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/app_locale_service.dart';
+import 'package:nourish/core/utils/app_locale_service.dart';
 
 // #626: the Kotlin side of this channel is what keeps Android's per-app
 // language picker agreeing with the app's own. These pin the shape of the

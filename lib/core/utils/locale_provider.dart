@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_labels.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_writer.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_labels.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_writer.dart';
 
 /// The app's chosen locale for the widget tree — and, through [AppLocale],
 /// for the code that has no BuildContext. This is the only writer of

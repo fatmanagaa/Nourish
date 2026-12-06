@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/delete_profile_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_profiles_usecase.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/profile/presentation/screens/profile_editor_screen.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_display_name.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_switch_coordinator.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/profile_avatar.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/profile_switcher_sheet.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/domain/usecase/delete_profile_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_profiles_usecase.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/profile/presentation/screens/profile_editor_screen.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_display_name.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_switch_coordinator.dart';
+import 'package:nourish/features/profile/presentation/widgets/profile_avatar.dart';
+import 'package:nourish/features/profile/presentation/widgets/profile_switcher_sheet.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class ManageProfilesScreen extends StatefulWidget {
   const ManageProfilesScreen({super.key});

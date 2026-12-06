@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/data/repository/water_intake_repository.dart';
+import 'package:nourish/core/data/repository/water_intake_repository.dart';
 
 class DeleteWaterIntakeUsecase {
   final WaterIntakeRepository _waterIntakeRepository;

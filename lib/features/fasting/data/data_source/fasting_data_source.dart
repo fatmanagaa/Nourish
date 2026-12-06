@@ -1,7 +1,7 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/core/data/dbo/fasting_session_dbo.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/data/dbo/fasting_session_dbo.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
 
 /// Stores fasting sessions keyed by session id. The data source intentionally
 /// makes no value-judgement about cancellation vs natural completion — both

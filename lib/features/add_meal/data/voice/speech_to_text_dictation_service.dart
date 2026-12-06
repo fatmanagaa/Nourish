@@ -1,7 +1,7 @@
 import 'dart:ui' show PlatformDispatcher;
 
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_service.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_service.dart';
 import 'package:speech_to_text/speech_recognition_error.dart';
 import 'package:speech_to_text/speech_to_text.dart';
 

@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_all_recipes_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/recipes/presentation/bloc/recipes_bloc.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/usecase/get_all_recipes_usecase.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/recipes/presentation/bloc/recipes_bloc.dart';
 
 class _FakeGetAllRecipesUseCase implements GetAllRecipesUseCase {
   List<RecipeEntity> recipes = [];

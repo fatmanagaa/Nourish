@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/onboarding/presentation/widgets/highlight_button.dart';
+import 'package:nourish/features/onboarding/presentation/widgets/highlight_button.dart';
 
 /// A blocked onboarding step used to swallow the tap. The footer button was
 /// built with `onPressed: null`, so a user with an incomplete page got no

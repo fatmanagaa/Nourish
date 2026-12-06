@@ -1,6 +1,6 @@
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
 
 /// Backend records as the resolver sees them, copied from the live backend
 /// on 2026-09-12 for #1164 and re-checked row for row on 2026-09-13:

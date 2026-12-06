@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
 
 /// A friendly empty state: a soft accent-tinted icon, a title, and optional
 /// supporting line. Used where a screen would otherwise show bare text, so an

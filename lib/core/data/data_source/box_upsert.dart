@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
+import 'package:nourish/core/utils/id_generator.dart';
 
 /// Which row survives when one identity appears more than once (#1357).
 ///

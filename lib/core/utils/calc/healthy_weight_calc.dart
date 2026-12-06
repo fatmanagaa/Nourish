@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:opennutritracker/core/utils/calc/bmi_calc.dart';
+import 'package:nourish/core/utils/calc/bmi_calc.dart';
 
 /// The body-weight span that puts someone of a given height inside the WHO
 /// healthy BMI band. The BMI formula solved for mass instead of index.

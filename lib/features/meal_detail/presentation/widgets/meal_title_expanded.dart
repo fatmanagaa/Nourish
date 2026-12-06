@@ -1,10 +1,10 @@
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/presentation/widgets/meal_value_unit_text.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
+import 'package:nourish/core/presentation/widgets/meal_value_unit_text.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/core/utils/extensions.dart';
 
 class MealTitleExpanded extends StatelessWidget {
   final MealEntity meal;

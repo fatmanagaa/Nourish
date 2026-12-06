@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// url_launcher's platform channel, mocked as in the onboarding page test

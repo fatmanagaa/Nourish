@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/features/fasting/presentation/bloc/fasting_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/features/fasting/presentation/bloc/fasting_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Renders only while a fasting session is active. The chip is the home
 /// surface's entire participation in fasting — no "start a fast" prompt

@@ -1,12 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/sp_food_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_food_dto.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/resolve_parsed_meals_usecase.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_relevance_ranker.dart';
-import 'package:opennutritracker/features/add_meal/util/resolver_relevance.dart';
+import 'package:nourish/features/add_meal/data/data_sources/sp_food_data_source.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_food_dto.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/domain/usecase/resolve_parsed_meals_usecase.dart';
+import 'package:nourish/features/add_meal/util/meal_relevance_ranker.dart';
+import 'package:nourish/features/add_meal/util/resolver_relevance.dart';
 
 import '../fixture/backend_pool_fixtures.dart';
 import '../fixture/backend_sibling_fixtures.dart';

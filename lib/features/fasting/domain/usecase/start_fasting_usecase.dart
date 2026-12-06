@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/utils/id_generator.dart';
-import 'package:opennutritracker/features/fasting/data/repository/fasting_repository.dart';
-import 'package:opennutritracker/features/fasting/domain/entity/fasting_session_entity.dart';
+import 'package:nourish/core/utils/id_generator.dart';
+import 'package:nourish/features/fasting/data/repository/fasting_repository.dart';
+import 'package:nourish/features/fasting/domain/entity/fasting_session_entity.dart';
 
 class StartFastingUseCase {
   final FastingRepository _repository;

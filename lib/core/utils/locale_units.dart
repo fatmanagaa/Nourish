@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
 
 /// Pulls the ISO country segment out of a platform locale name such as
 /// `en_GB`, `en-GB`, `en_GB.UTF-8`, `en` or `C`. Returns null when the

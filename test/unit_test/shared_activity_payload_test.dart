@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io' show gzip;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_activity_payload.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/features/home/domain/entity/shared_activity_payload.dart';
 
 UserActivityEntity _testActivity({
   required String code,

@@ -3,10 +3,10 @@ import 'dart:typed_data';
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_photo_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/read_meal_photo_usecase.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/domain/meal_photo_interpreter.dart';
+import 'package:nourish/features/add_meal/domain/usecase/read_meal_photo_usecase.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 class _MemoryStorage implements FlutterSecureStorage {
   /// Starts with the agreement already given.

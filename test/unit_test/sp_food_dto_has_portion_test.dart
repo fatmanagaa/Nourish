@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_food_dto.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_food_dto.dart';
 
 /// A `food_summary` row as `search_food_summary` sends it: the columns the
 /// view has always had, plus — once the backend's

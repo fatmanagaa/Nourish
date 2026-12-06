@@ -1,9 +1,9 @@
-import 'package:opennutritracker/core/domain/entity/calories_profile_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_gender_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_weight_goal_entity.dart';
-import 'package:opennutritracker/core/utils/bounds/ranges_const.dart';
-import 'package:opennutritracker/core/utils/calc/tdee_calc.dart';
+import 'package:nourish/core/domain/entity/calories_profile_entity.dart';
+import 'package:nourish/core/domain/entity/user_entity.dart';
+import 'package:nourish/core/domain/entity/user_gender_entity.dart';
+import 'package:nourish/core/domain/entity/user_weight_goal_entity.dart';
+import 'package:nourish/core/utils/bounds/ranges_const.dart';
+import 'package:nourish/core/utils/calc/tdee_calc.dart';
 
 class CalorieGoalCalc {
   static const double loseWeightKcalAdjustment = -500;

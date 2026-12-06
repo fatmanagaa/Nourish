@@ -1,19 +1,19 @@
 import 'package:logging/logging.dart';
 import 'package:meta/meta.dart';
-import 'package:opennutritracker/core/data/data_source/health/external_workout.dart';
-import 'package:opennutritracker/core/data/data_source/health/health_connect_workout_reader.dart';
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
-import 'package:opennutritracker/core/data/repository/health_import_repository.dart';
-import 'package:opennutritracker/core/data/repository/user_activity_repository.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/entity/physical_activity_entity.dart';
-import 'package:opennutritracker/core/domain/entity/user_activity_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_physical_activity_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/log_user_activity_usecase.dart';
-import 'package:opennutritracker/core/utils/calc/day_boundary_calc.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
-import 'package:opennutritracker/core/utils/id_generator.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
+import 'package:nourish/core/data/data_source/health/external_workout.dart';
+import 'package:nourish/core/data/data_source/health/health_connect_workout_reader.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
+import 'package:nourish/core/data/repository/health_import_repository.dart';
+import 'package:nourish/core/data/repository/user_activity_repository.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
+import 'package:nourish/core/domain/entity/user_activity_entity.dart';
+import 'package:nourish/core/domain/usecase/get_physical_activity_usecase.dart';
+import 'package:nourish/core/domain/usecase/log_user_activity_usecase.dart';
+import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/utils/id_generator.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
 
 /// Pulls finished workouts out of Health Connect / Apple Health and files
 /// them as activities, crediting a user-tunable share of the energy the

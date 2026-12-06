@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/l10n/shipped_locales.dart';
+import 'package:nourish/core/l10n/shipped_locales.dart';
 
 import '../../tool/check_locales.dart';
 

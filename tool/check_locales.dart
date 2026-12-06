@@ -17,7 +17,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:opennutritracker/core/l10n/shipped_locales.dart';
+import 'package:nourish/core/l10n/shipped_locales.dart';
 
 const _plistPath = 'ios/Runner/Info.plist';
 const _localesConfigPath = 'android/app/src/main/res/xml/locales_config.xml';

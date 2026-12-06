@@ -2,8 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/sp_food_data_source.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/add_meal/data/data_sources/sp_food_data_source.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 /// Answers every request with [status] and [body], so the same data source

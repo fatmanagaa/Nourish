@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/data/dbo/config_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/data/dbo/config_dbo.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
 
 /// The active profile's goal settings as they travel in a JSON backup, as
 /// `goal_settings.json` (#1363).

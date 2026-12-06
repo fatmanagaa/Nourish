@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/data/repository/config_repository.dart';
+import 'package:nourish/core/data/repository/config_repository.dart';
 
 /// Persists the user's one-time acknowledgement of the disordered-eating
 /// sensitivity warning. Once acknowledged, the warning dialog stays

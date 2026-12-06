@@ -1,8 +1,8 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
 
 /// One-time content warning shown before the fasting timer becomes usable.
 ///

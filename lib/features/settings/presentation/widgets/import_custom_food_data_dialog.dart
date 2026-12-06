@@ -1,15 +1,15 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/calendar_day_bloc.dart';
-import 'package:opennutritracker/features/diary/presentation/bloc/diary_bloc.dart';
-import 'package:opennutritracker/features/home/presentation/bloc/home_bloc.dart';
-import 'package:opennutritracker/features/recipes/presentation/bloc/recipes_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/export_import_bloc.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/export_import_error_text.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/diary/presentation/bloc/calendar_day_bloc.dart';
+import 'package:nourish/features/diary/presentation/bloc/diary_bloc.dart';
+import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/features/recipes/presentation/bloc/recipes_bloc.dart';
+import 'package:nourish/features/settings/presentation/bloc/export_import_bloc.dart';
+import 'package:nourish/features/settings/presentation/widgets/export_import_error_text.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
 
 /// Import flow for user-supplied food data. A SegmentedButton at the top
 /// lets the user pick whether they're working with CSV files (meals or

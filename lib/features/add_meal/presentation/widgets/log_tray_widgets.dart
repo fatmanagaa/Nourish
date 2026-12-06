@@ -1,10 +1,10 @@
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/energy_display.dart';
-import 'package:opennutritracker/features/add_meal/presentation/log_tray.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/energy_display.dart';
+import 'package:nourish/features/add_meal/presentation/log_tray.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The "To log" list on the add-food screen: what has been picked so far,
 /// each with a way to take it off again.

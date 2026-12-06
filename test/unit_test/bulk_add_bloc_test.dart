@@ -2,18 +2,18 @@ import 'dart:typed_data';
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_photo_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_text_interpreter.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/read_meal_photo_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/read_meal_text_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/resolve_parsed_meals_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/search_products_usecase.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/bulk_add_bloc.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/features/add_meal/domain/meal_photo_interpreter.dart';
+import 'package:nourish/features/add_meal/domain/meal_text_interpreter.dart';
+import 'package:nourish/features/add_meal/domain/usecase/read_meal_photo_usecase.dart';
+import 'package:nourish/features/add_meal/domain/usecase/read_meal_text_usecase.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/domain/usecase/resolve_parsed_meals_usecase.dart';
+import 'package:nourish/features/add_meal/domain/usecase/search_products_usecase.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/bulk_add_bloc.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
 MealEntity meal(
   String name, {

@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/utils/csv_row_parser.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/core/utils/csv_row_parser.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
 
 /// Result of importing a CSV file. [meals] holds successfully parsed rows,
 /// [errors] holds one entry per skipped row (with the 1-based row number

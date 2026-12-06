@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
 
 String formatProfileWeight(double weight) {
   final roundedToOneDecimal = double.parse(weight.toStringAsFixed(1));

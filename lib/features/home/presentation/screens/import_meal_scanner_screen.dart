@@ -3,13 +3,13 @@ import 'dart:async';
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/presentation/scanner_orientation_mixin.dart';
-import 'package:opennutritracker/features/add_meal/presentation/add_meal_type.dart';
-import 'package:opennutritracker/features/home/domain/entity/shared_meal_payload.dart';
-import 'package:opennutritracker/features/home/presentation/widgets/shared_meal_import_dialogs.dart';
-import 'package:opennutritracker/features/home/presentation/widgets/shared_meal_importer.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/presentation/scanner_orientation_mixin.dart';
+import 'package:nourish/features/add_meal/presentation/add_meal_type.dart';
+import 'package:nourish/features/home/domain/entity/shared_meal_payload.dart';
+import 'package:nourish/features/home/presentation/widgets/shared_meal_import_dialogs.dart';
+import 'package:nourish/features/home/presentation/widgets/shared_meal_importer.dart';
+import 'package:nourish/generated/l10n.dart';
 
 
 class ImportMealScannerArguments {

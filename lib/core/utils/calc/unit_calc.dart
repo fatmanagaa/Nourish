@@ -1,6 +1,6 @@
 import 'package:flutter/cupertino.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/extensions.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class UnitCalc {
   /// Thermochemical factor used by Open Food Facts, the USDA Food Data

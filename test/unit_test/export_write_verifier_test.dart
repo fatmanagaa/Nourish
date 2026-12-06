@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/export_write_verifier.dart';
+import 'package:nourish/core/utils/export_write_verifier.dart';
 
 void main() {
   group('ExportWriteVerifier', () {

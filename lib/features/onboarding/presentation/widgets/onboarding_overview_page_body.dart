@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/kcal_goal_breakdown_entity.dart';
-import 'package:opennutritracker/core/presentation/sources_screen.dart';
-import 'package:opennutritracker/core/presentation/widgets/low_kcal_warning_card.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/core/utils/energy_display.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/kcal_goal_info_screen.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/kcal_goal_breakdown_entity.dart';
+import 'package:nourish/core/presentation/sources_screen.dart';
+import 'package:nourish/core/presentation/widgets/low_kcal_warning_card.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/energy_display.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/features/settings/presentation/widgets/kcal_goal_info_screen.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 class OnboardingOverviewPageBody extends StatelessWidget {

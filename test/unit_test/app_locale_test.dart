@@ -5,13 +5,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:opennutritracker/core/utils/app_locale.dart';
-import 'package:opennutritracker/core/l10n/shipped_locales.dart';
-import 'package:opennutritracker/core/utils/locale_provider.dart';
-import 'package:opennutritracker/core/utils/supported_language.dart';
-import 'package:opennutritracker/features/add_meal/data/data_sources/off_data_source.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/off/off_product_dto.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/utils/app_locale.dart';
+import 'package:nourish/core/l10n/shipped_locales.dart';
+import 'package:nourish/core/utils/locale_provider.dart';
+import 'package:nourish/core/utils/supported_language.dart';
+import 'package:nourish/features/add_meal/data/data_sources/off_data_source.dart';
+import 'package:nourish/features/add_meal/data/dto/off/off_product_dto.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 /// Food names must follow the language the app is read in, not the device

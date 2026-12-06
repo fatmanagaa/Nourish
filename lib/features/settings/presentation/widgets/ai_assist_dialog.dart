@@ -2,15 +2,15 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/presentation/ai_assist_summary.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/core/utils/ai_model_catalogue.dart';
-import 'package:opennutritracker/core/utils/ai_model_list_api.dart';
-import 'package:opennutritracker/core/utils/plaintext_destination_guard.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/run_ai_endpoint_probe_usecase.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/ai_consent_screen.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/ai_assist_summary.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/ai_model_catalogue.dart';
+import 'package:nourish/core/utils/ai_model_list_api.dart';
+import 'package:nourish/core/utils/plaintext_destination_guard.dart';
+import 'package:nourish/features/add_meal/domain/usecase/probe_ai_endpoint_usecase.dart';
+import 'package:nourish/features/add_meal/domain/usecase/run_ai_endpoint_probe_usecase.dart';
+import 'package:nourish/features/settings/presentation/widgets/ai_consent_screen.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Where the user chooses a provider, supplies a key for it, picks a model,
 /// and pauses or removes any of it.

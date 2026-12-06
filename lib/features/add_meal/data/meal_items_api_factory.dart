@@ -1,12 +1,12 @@
 import 'package:http/http.dart' as http;
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/core/utils/ai_model_catalogue.dart';
-import 'package:opennutritracker/core/utils/gemini_endpoint.dart';
-import 'package:opennutritracker/core/utils/plaintext_destination_guard.dart';
-import 'package:opennutritracker/features/add_meal/data/anthropic_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/data/openai_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/data/openai_compatible_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/utils/ai_model_catalogue.dart';
+import 'package:nourish/core/utils/gemini_endpoint.dart';
+import 'package:nourish/core/utils/plaintext_destination_guard.dart';
+import 'package:nourish/features/add_meal/data/anthropic_meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/openai_meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/openai_compatible_meal_items_api.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
 
 /// Turns a stored selection into the client that will carry it.
 ///

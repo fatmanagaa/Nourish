@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/presentation/widgets/share_qr_dialog.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/features/meal_detail/meal_detail_screen.dart';
-import 'package:opennutritracker/features/recipes/domain/entity/shared_recipe_payload.dart';
-import 'package:opennutritracker/features/recipes/presentation/bloc/recipe_detail_bloc.dart';
-import 'package:opennutritracker/features/recipes/presentation/screens/recipe_builder_screen.dart';
-import 'package:opennutritracker/features/recipes/presentation/widgets/ingredient_list_item.dart';
-import 'package:opennutritracker/features/recipes/presentation/widgets/recipe_nutrition_summary.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/presentation/widgets/share_qr_dialog.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/features/meal_detail/meal_detail_screen.dart';
+import 'package:nourish/features/recipes/domain/entity/shared_recipe_payload.dart';
+import 'package:nourish/features/recipes/presentation/bloc/recipe_detail_bloc.dart';
+import 'package:nourish/features/recipes/presentation/screens/recipe_builder_screen.dart';
+import 'package:nourish/features/recipes/presentation/widgets/ingredient_list_item.dart';
+import 'package:nourish/features/recipes/presentation/widgets/recipe_nutrition_summary.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class RecipeDetailArguments {
   final String recipeId;

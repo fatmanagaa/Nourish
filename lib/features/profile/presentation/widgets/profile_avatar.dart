@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/utils/user_image_storage.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/utils/user_image_storage.dart';
 
 /// Round avatar for a profile: shows the profile picture when one is set,
 /// otherwise the first letter of the name, falling back to a person icon

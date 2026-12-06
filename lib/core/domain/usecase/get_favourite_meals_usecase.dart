@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/data/repository/favourite_meal_repository.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/repository/favourite_meal_repository.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 
 class GetFavouriteMealsUsecase {
   final FavouriteMealRepository _favouriteMealRepository;

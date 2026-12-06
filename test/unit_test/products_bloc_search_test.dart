@@ -1,13 +1,13 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/search_products_usecase.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/food_bloc.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/products_bloc.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/search_debounce.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/features/add_meal/domain/usecase/search_products_usecase.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/food_bloc.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/products_bloc.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/search_debounce.dart';
 
 /// Controllable fake: each search call returns a future the test completes
 /// explicitly, so in-flight cancellation by the restartable transformer can

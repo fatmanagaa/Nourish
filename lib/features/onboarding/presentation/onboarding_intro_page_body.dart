@@ -1,14 +1,14 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/presentation/sources_screen.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_banner_version.dart';
-import 'package:opennutritracker/core/utils/app_const.dart';
-import 'package:opennutritracker/core/utils/demo/demo_seeder.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/core/utils/url_const.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_switch_coordinator.dart';
-import 'package:opennutritracker/generated/l10n.dart';
-import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
+import 'package:nourish/core/presentation/sources_screen.dart';
+import 'package:nourish/core/presentation/widgets/app_banner_version.dart';
+import 'package:nourish/core/utils/app_const.dart';
+import 'package:nourish/core/utils/demo/demo_seeder.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/core/utils/url_const.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_switch_coordinator.dart';
+import 'package:nourish/generated/l10n.dart';
+import 'package:nourish/core/utils/safe_url_launcher.dart';
 
 class OnboardingIntroPageBody extends StatefulWidget {
   const OnboardingIntroPageBody({

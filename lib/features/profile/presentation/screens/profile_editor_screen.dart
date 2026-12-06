@@ -2,13 +2,13 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/update_profile_usecase.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/user_image_storage.dart';
-import 'package:opennutritracker/core/presentation/widgets/user_image_picker_tile.dart';
-import 'package:opennutritracker/core/utils/demo/unsplash_attribution.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/domain/usecase/update_profile_usecase.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/user_image_storage.dart';
+import 'package:nourish/core/presentation/widgets/user_image_picker_tile.dart';
+import 'package:nourish/core/utils/demo/unsplash_attribution.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Edits a single profile's name and picture. The picture is imported the
 /// moment it's picked (the profile already has an id to key the file by),

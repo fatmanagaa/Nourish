@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/data/repository/custom_activity_template_repository.dart';
-import 'package:opennutritracker/core/domain/entity/custom_activity_template_entity.dart';
+import 'package:nourish/core/data/repository/custom_activity_template_repository.dart';
+import 'package:nourish/core/domain/entity/custom_activity_template_entity.dart';
 
 class AddCustomActivityTemplateUsecase {
   final CustomActivityTemplateRepository _repository;

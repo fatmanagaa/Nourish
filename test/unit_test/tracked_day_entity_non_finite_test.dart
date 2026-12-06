@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/dbo/tracked_day_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/tracked_day_entity.dart';
+import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
+import 'package:nourish/core/domain/entity/tracked_day_entity.dart';
 
 /// A day that took in a NaN intake keeps NaN in its running totals on disk
 /// (#1254). NaN.toInt() throws in the Trends and Diary cards, so the entity

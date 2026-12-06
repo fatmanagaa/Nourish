@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/util/photo_metadata.dart';
+import 'package:nourish/features/add_meal/util/photo_metadata.dart';
 
 import '../fixture/photo_fixtures.dart';
 

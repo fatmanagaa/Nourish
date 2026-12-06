@@ -1,6 +1,6 @@
-import 'package:opennutritracker/core/data/data_source/water_intake_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/water_intake_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/core/data/data_source/water_intake_data_source.dart';
+import 'package:nourish/core/data/dbo/water_intake_dbo.dart';
+import 'package:nourish/core/domain/entity/water_intake_entity.dart';
 
 class WaterIntakeRepository {
   final WaterIntakeDataSource _waterIntakeDataSource;

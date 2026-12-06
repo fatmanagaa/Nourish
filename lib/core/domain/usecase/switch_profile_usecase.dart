@@ -1,11 +1,11 @@
-import 'package:opennutritracker/core/data/data_source/config_data_source.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/utils/config_initializer.dart';
-import 'package:opennutritracker/core/utils/hive_db_provider.dart';
-import 'package:opennutritracker/core/utils/off_micronutrient_repair.dart';
-import 'package:opennutritracker/core/utils/secure_app_storage_provider.dart';
-import 'package:opennutritracker/core/utils/tracked_day_lock.dart';
-import 'package:opennutritracker/core/utils/tracked_day_reconciler.dart';
+import 'package:nourish/core/data/data_source/config_data_source.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/utils/config_initializer.dart';
+import 'package:nourish/core/utils/hive_db_provider.dart';
+import 'package:nourish/core/utils/off_micronutrient_repair.dart';
+import 'package:nourish/core/utils/secure_app_storage_provider.dart';
+import 'package:nourish/core/utils/tracked_day_lock.dart';
+import 'package:nourish/core/utils/tracked_day_reconciler.dart';
 
 /// Makes [profile] the active profile: swaps the open box-set, persists
 /// the active pointer, and seeds the target's config if it's brand new.

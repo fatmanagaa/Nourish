@@ -1,5 +1,5 @@
 import 'package:json_annotation/json_annotation.dart';
-import 'package:opennutritracker/features/add_meal/data/dto/sp/sp_const.dart';
+import 'package:nourish/features/add_meal/data/dto/sp/sp_const.dart';
 
 part 'sp_food_dto.g.dart';
 

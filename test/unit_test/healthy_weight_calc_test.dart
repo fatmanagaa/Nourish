@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/bounds/validator.dart';
-import 'package:opennutritracker/core/utils/calc/bmi_calc.dart';
-import 'package:opennutritracker/core/utils/calc/healthy_weight_calc.dart';
-import 'package:opennutritracker/core/domain/entity/user_bmi_entity.dart';
+import 'package:nourish/core/utils/bounds/validator.dart';
+import 'package:nourish/core/utils/calc/bmi_calc.dart';
+import 'package:nourish/core/utils/calc/healthy_weight_calc.dart';
+import 'package:nourish/core/domain/entity/user_bmi_entity.dart';
 
 void main() {
   group('HealthyWeightRange.forHeightCm', () {

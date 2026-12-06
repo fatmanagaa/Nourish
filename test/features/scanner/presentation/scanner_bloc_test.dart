@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/app_theme_entity.dart';
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/scanner/data/product_not_found_exception.dart';
-import 'package:opennutritracker/features/scanner/domain/usecase/search_product_by_barcode_usecase.dart';
-import 'package:opennutritracker/features/scanner/presentation/scanner_bloc.dart';
+import 'package:nourish/core/domain/entity/app_theme_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/scanner/data/product_not_found_exception.dart';
+import 'package:nourish/features/scanner/domain/usecase/search_product_by_barcode_usecase.dart';
+import 'package:nourish/features/scanner/presentation/scanner_bloc.dart';
 
 /// Only ever reached if the bloc stops emitting altogether. Every fake here
 /// settles on the next microtask, so this is slack against a hung stream

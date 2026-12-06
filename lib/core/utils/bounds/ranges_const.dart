@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
 
 class Ranges {
   static const Duration maxAge = Duration(days: 365 * 130);

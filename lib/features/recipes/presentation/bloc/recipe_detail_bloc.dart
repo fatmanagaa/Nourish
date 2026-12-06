@@ -1,8 +1,8 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/delete_recipe_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_recipe_by_id_usecase.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/core/domain/usecase/delete_recipe_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_recipe_by_id_usecase.dart';
 
 part 'recipe_detail_event.dart';
 part 'recipe_detail_state.dart';

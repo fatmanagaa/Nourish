@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/off_country.dart';
+import 'package:nourish/core/utils/off_country.dart';
 
 void main() {
   group('OffCountry.fromLocale', () {

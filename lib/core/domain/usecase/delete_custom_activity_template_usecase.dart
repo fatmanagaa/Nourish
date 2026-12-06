@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/data/repository/custom_activity_template_repository.dart';
+import 'package:nourish/core/data/repository/custom_activity_template_repository.dart';
 
 class DeleteCustomActivityTemplateUsecase {
   final CustomActivityTemplateRepository _repository;

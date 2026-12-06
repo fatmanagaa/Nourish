@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_goal_selection_entity.dart';
-import 'package:opennutritracker/features/onboarding/presentation/widgets/onboarding_goal_page_body.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_goal_selection_entity.dart';
+import 'package:nourish/features/onboarding/presentation/widgets/onboarding_goal_page_body.dart';
+import 'package:nourish/generated/l10n.dart';
 
 import '../../../../helpers/test_l10n.dart';
 

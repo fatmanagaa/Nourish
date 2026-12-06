@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:opennutritracker/core/domain/usecase/delete_recipe_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/get_config_usecase.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/edit_meal/presentation/edit_meal_screen.dart';
-import 'package:opennutritracker/features/recipes/presentation/bloc/recipes_bloc.dart';
-import 'package:opennutritracker/features/recipes/presentation/screens/recipe_detail_screen.dart';
-import 'package:opennutritracker/features/recipes/presentation/widgets/custom_meals_tab.dart';
-import 'package:opennutritracker/features/recipes/presentation/widgets/recipe_list_item.dart';
-import 'package:opennutritracker/features/settings/presentation/bloc/custom_meals_bloc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/usecase/delete_recipe_usecase.dart';
+import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/edit_meal/presentation/edit_meal_screen.dart';
+import 'package:nourish/features/recipes/presentation/bloc/recipes_bloc.dart';
+import 'package:nourish/features/recipes/presentation/screens/recipe_detail_screen.dart';
+import 'package:nourish/features/recipes/presentation/widgets/custom_meals_tab.dart';
+import 'package:nourish/features/recipes/presentation/widgets/recipe_list_item.dart';
+import 'package:nourish/features/settings/presentation/bloc/custom_meals_bloc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class RecipesPage extends StatefulWidget {
   const RecipesPage({super.key});

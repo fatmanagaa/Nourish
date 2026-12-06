@@ -1,7 +1,7 @@
-import 'package:opennutritracker/features/add_meal/domain/meal_interpreter_exception.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/domain/meal_interpreter_exception.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
 
-export 'package:opennutritracker/features/add_meal/domain/meal_interpreter_exception.dart';
+export 'package:nourish/features/add_meal/domain/meal_interpreter_exception.dart';
 
 /// What the app is asking a model to read.
 ///

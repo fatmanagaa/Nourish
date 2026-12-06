@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
-import 'package:opennutritracker/core/utils/csv_meal_importer.dart';
-import 'package:opennutritracker/core/utils/csv_recipe_importer.dart';
-import 'package:opennutritracker/features/settings/domain/export_import_failure.dart';
+import 'package:nourish/core/utils/csv_meal_importer.dart';
+import 'package:nourish/core/utils/csv_recipe_importer.dart';
+import 'package:nourish/features/settings/domain/export_import_failure.dart';
 
 class DownloadSampleCsvUsecase {
   static const mealsSampleFileName = 'opennutritracker-meals-sample.csv';

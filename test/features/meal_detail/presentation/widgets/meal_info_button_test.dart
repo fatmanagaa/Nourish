@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/activity_detail/presentation/widget/activity_info_button.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/meal_detail/presentation/widgets/meal_info_button.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/features/activity_detail/presentation/widget/activity_info_button.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/meal_detail/presentation/widgets/meal_info_button.dart';
+import 'package:nourish/generated/l10n.dart';
 
 import '../../../../helpers/test_l10n.dart';
 

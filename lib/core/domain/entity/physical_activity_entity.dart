@@ -1,9 +1,9 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/data/dbo/physical_activity_dbo.dart';
-import 'package:opennutritracker/core/utils/custom_icons.dart';
-import 'package:opennutritracker/core/utils/energy_unit_provider.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/dbo/physical_activity_dbo.dart';
+import 'package:nourish/core/utils/custom_icons.dart';
+import 'package:nourish/core/utils/energy_unit_provider.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:provider/provider.dart';
 
 /// A physical activity with it's measured MET value by the

@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_service.dart';
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_transcript.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_service.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_transcript.dart';
 
 /// Strings recognizer segments into one dictation the user experiences as a
 /// single "tap, speak, pause" action.

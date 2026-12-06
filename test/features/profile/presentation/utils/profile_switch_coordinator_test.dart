@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/data/repository/user_repository.dart';
-import 'package:opennutritracker/core/domain/entity/profile_entity.dart';
-import 'package:opennutritracker/core/domain/usecase/get_profiles_usecase.dart';
-import 'package:opennutritracker/core/domain/usecase/switch_profile_usecase.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/core/utils/navigation_options.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_labels.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_snapshot.dart';
-import 'package:opennutritracker/core/utils/widget/calorie_widget_writer.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_switch_coordinator.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/data/repository/user_repository.dart';
+import 'package:nourish/core/domain/entity/profile_entity.dart';
+import 'package:nourish/core/domain/usecase/get_profiles_usecase.dart';
+import 'package:nourish/core/domain/usecase/switch_profile_usecase.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/core/utils/navigation_options.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_labels.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_snapshot.dart';
+import 'package:nourish/core/utils/widget/calorie_widget_writer.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_switch_coordinator.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class _FakeSwitchProfileUsecase extends Fake implements SwitchProfileUsecase {
   @override

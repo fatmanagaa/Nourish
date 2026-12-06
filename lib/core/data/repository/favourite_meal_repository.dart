@@ -1,11 +1,11 @@
-import 'package:opennutritracker/core/data/data_source/custom_meal_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/favourite_meal_data_source.dart';
-import 'package:opennutritracker/core/data/data_source/recipe_data_source.dart';
-import 'package:opennutritracker/core/data/dbo/favourite_meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/meal_dbo.dart';
-import 'package:opennutritracker/core/data/dbo/recipe_dbo.dart';
-import 'package:opennutritracker/core/domain/entity/recipe_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/core/data/data_source/custom_meal_data_source.dart';
+import 'package:nourish/core/data/data_source/favourite_meal_data_source.dart';
+import 'package:nourish/core/data/data_source/recipe_data_source.dart';
+import 'package:nourish/core/data/dbo/favourite_meal_dbo.dart';
+import 'package:nourish/core/data/dbo/meal_dbo.dart';
+import 'package:nourish/core/data/dbo/recipe_dbo.dart';
+import 'package:nourish/core/domain/entity/recipe_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
 import 'package:stream_transform/stream_transform.dart';
 
 class FavouriteMealRepository {

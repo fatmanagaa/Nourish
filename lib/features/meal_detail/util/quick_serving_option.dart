@@ -1,5 +1,5 @@
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/meal_detail/presentation/bloc/meal_detail_bloc.dart';
 
 /// One preset a user can tap in the meal-detail sheet to jump the
 /// quantity + unit inputs to a common portion without typing.

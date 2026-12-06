@@ -1,12 +1,12 @@
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/domain/entity/user_bmi_entity.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/extensions.dart';
-import 'package:opennutritracker/core/presentation/sources_screen.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/bmi_info_screen.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/user_bmi_entity.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/extensions.dart';
+import 'package:nourish/core/presentation/sources_screen.dart';
+import 'package:nourish/features/profile/presentation/widgets/bmi_info_screen.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class BMIOverview extends StatelessWidget {
   final double bmiValue;

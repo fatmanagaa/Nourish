@@ -1,4 +1,4 @@
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
 
 /// One point on the weight-trend moving-average line.
 class WeightMovingAveragePoint {

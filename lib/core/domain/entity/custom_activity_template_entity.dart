@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:opennutritracker/core/data/data_source/custom_activity_template_dbo.dart';
+import 'package:nourish/core/data/data_source/custom_activity_template_dbo.dart';
 
 /// Domain model for a saved Custom activity template (#70 follow-up).
 ///

@@ -1,6 +1,6 @@
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:json_annotation/json_annotation.dart';
-import 'package:opennutritracker/core/domain/entity/weight_log_entity.dart';
+import 'package:nourish/core/domain/entity/weight_log_entity.dart';
 
 part 'weight_log_dbo.g.dart';
 

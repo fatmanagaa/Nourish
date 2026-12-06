@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Translates the English measure-unit word in a serving label at display
 /// time — "1 slice (38 g)" becomes "1 Scheibe (38 g)" for a German user.

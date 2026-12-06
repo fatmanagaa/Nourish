@@ -1,5 +1,5 @@
-import 'package:opennutritracker/core/domain/entity/config_entity.dart';
-import 'package:opennutritracker/core/domain/entity/intake_type_entity.dart';
+import 'package:nourish/core/domain/entity/config_entity.dart';
+import 'package:nourish/core/domain/entity/intake_type_entity.dart';
 
 /// Suggests a meal type based on the local time of day.
 ///

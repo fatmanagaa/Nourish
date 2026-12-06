@@ -3,20 +3,20 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
-import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
-import 'package:opennutritracker/core/presentation/widgets/error_dialog.dart';
-import 'package:opennutritracker/core/styles/app_palette.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/locator.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/food_bloc.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/products_bloc.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/recent_meal_bloc.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/search_debounce.dart';
-import 'package:opennutritracker/features/add_meal/presentation/widgets/default_results_widget.dart';
-import 'package:opennutritracker/features/add_meal/presentation/widgets/meal_search_bar.dart';
-import 'package:opennutritracker/features/add_meal/presentation/widgets/no_results_widget.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/widgets/app_card.dart';
+import 'package:nourish/core/presentation/widgets/error_dialog.dart';
+import 'package:nourish/core/styles/app_palette.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/locator.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/food_bloc.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/products_bloc.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/recent_meal_bloc.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/search_debounce.dart';
+import 'package:nourish/features/add_meal/presentation/widgets/default_results_widget.dart';
+import 'package:nourish/features/add_meal/presentation/widgets/meal_search_bar.dart';
+import 'package:nourish/features/add_meal/presentation/widgets/no_results_widget.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Reusable 3-tab food search (Products / Food / Recently) that delegates the
 /// "selected" action to a callback rather than pushing MealDetailScreen.

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/presentation/ai_assist_summary.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
+import 'package:nourish/core/presentation/ai_assist_summary.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
 
 import '../helpers/test_l10n.dart';
 

@@ -4,10 +4,10 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:logging/logging.dart';
-import 'package:opennutritracker/features/add_meal/data/anthropic_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/data/openai_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/data/openai_compatible_meal_items_api.dart';
-import 'package:opennutritracker/features/add_meal/domain/meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/anthropic_meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/openai_meal_items_api.dart';
+import 'package:nourish/features/add_meal/data/openai_compatible_meal_items_api.dart';
+import 'package:nourish/features/add_meal/domain/meal_items_api.dart';
 
 /// The rules every [MealItemsApi] must obey, whatever wire format it speaks.
 ///

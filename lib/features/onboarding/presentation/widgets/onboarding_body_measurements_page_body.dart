@@ -3,15 +3,15 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/core/presentation/sources_screen.dart';
-import 'package:opennutritracker/core/utils/bounds/validator.dart';
-import 'package:opennutritracker/core/utils/calc/healthy_weight_calc.dart';
-import 'package:opennutritracker/core/utils/calc/unit_calc.dart';
-import 'package:opennutritracker/features/profile/presentation/utils/profile_display_format.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/body_weight_input.dart';
-import 'package:opennutritracker/features/profile/presentation/widgets/feet_inches_input.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/core/presentation/sources_screen.dart';
+import 'package:nourish/core/utils/bounds/validator.dart';
+import 'package:nourish/core/utils/calc/healthy_weight_calc.dart';
+import 'package:nourish/core/utils/calc/unit_calc.dart';
+import 'package:nourish/features/profile/presentation/utils/profile_display_format.dart';
+import 'package:nourish/features/profile/presentation/widgets/body_weight_input.dart';
+import 'package:nourish/features/profile/presentation/widgets/feet_inches_input.dart';
+import 'package:nourish/generated/l10n.dart';
 
 class OnboardingBodyMeasurementsPageBody extends StatefulWidget {
   final Function(

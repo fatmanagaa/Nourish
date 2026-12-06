@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/domain/voice/dictation_service.dart';
-import 'package:opennutritracker/features/add_meal/presentation/voice/dictation_session.dart';
+import 'package:nourish/features/add_meal/domain/voice/dictation_service.dart';
+import 'package:nourish/features/add_meal/presentation/voice/dictation_session.dart';
 
 /// A recognizer the test drives, whose readiness can be held back.
 class _FakeService implements DictationService {

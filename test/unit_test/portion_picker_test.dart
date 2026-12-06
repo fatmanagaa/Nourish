@@ -1,12 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_nutriments_entity.dart';
-import 'package:opennutritracker/features/add_meal/domain/entity/meal_portion_entity.dart';
-import 'package:opennutritracker/features/add_meal/presentation/bloc/bulk_add_bloc.dart';
-import 'package:opennutritracker/features/add_meal/domain/usecase/resolve_parsed_meals_usecase.dart';
-import 'package:opennutritracker/features/add_meal/util/meal_text_parser.dart';
-import 'package:opennutritracker/features/add_meal/util/portion_unit.dart';
-import 'package:opennutritracker/features/meal_detail/util/meal_quantity_converter.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_nutriments_entity.dart';
+import 'package:nourish/features/add_meal/domain/entity/meal_portion_entity.dart';
+import 'package:nourish/features/add_meal/presentation/bloc/bulk_add_bloc.dart';
+import 'package:nourish/features/add_meal/domain/usecase/resolve_parsed_meals_usecase.dart';
+import 'package:nourish/features/add_meal/util/meal_text_parser.dart';
+import 'package:nourish/features/add_meal/util/portion_unit.dart';
+import 'package:nourish/features/meal_detail/util/meal_quantity_converter.dart';
 
 MealEntity _meal({
   double? servingQuantity,

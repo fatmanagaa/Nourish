@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/utils/health_rationale_service.dart';
+import 'package:nourish/core/utils/health_rationale_service.dart';
 
 // #927: Health Connect asks the app to explain what it wants health data for
 // by starting it with one of two intents. The manifest declared both and

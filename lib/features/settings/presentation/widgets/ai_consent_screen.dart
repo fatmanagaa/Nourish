@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/presentation/ai_assist_summary.dart';
-import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/presentation/ai_assist_summary.dart';
+import 'package:nourish/core/utils/ai_credential_storage.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// The agreement that stands between pressing OK and a credential being
 /// stored.

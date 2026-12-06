@@ -1,9 +1,9 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:opennutritracker/core/styles/dimens.dart';
-import 'package:opennutritracker/core/utils/user_image_storage.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/styles/dimens.dart';
+import 'package:nourish/core/utils/user_image_storage.dart';
+import 'package:nourish/generated/l10n.dart';
 
 /// Shared picker tile used by both the recipe builder and the Edit
 /// Meal screen so the affordance feels the same in either place: a

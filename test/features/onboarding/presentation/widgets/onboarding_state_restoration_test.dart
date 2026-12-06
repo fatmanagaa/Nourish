@@ -6,16 +6,16 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:opennutritracker/core/domain/entity/body_weight_unit_entity.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_activity_selection_entity.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_gender_selection_entity.dart';
-import 'package:opennutritracker/features/onboarding/domain/entity/user_goal_selection_entity.dart';
-import 'package:opennutritracker/features/onboarding/presentation/onboarding_intro_page_body.dart';
-import 'package:opennutritracker/features/onboarding/presentation/widgets/onboarding_about_you_page_body.dart';
-import 'package:opennutritracker/features/onboarding/presentation/widgets/onboarding_goal_page_body.dart';
-import 'package:opennutritracker/features/onboarding/presentation/widgets/onboarding_body_measurements_page_body.dart';
-import 'package:opennutritracker/features/onboarding/presentation/widgets/onboarding_activity_page_body.dart';
-import 'package:opennutritracker/generated/l10n.dart';
+import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_activity_selection_entity.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_gender_selection_entity.dart';
+import 'package:nourish/features/onboarding/domain/entity/user_goal_selection_entity.dart';
+import 'package:nourish/features/onboarding/presentation/onboarding_intro_page_body.dart';
+import 'package:nourish/features/onboarding/presentation/widgets/onboarding_about_you_page_body.dart';
+import 'package:nourish/features/onboarding/presentation/widgets/onboarding_goal_page_body.dart';
+import 'package:nourish/features/onboarding/presentation/widgets/onboarding_body_measurements_page_body.dart';
+import 'package:nourish/features/onboarding/presentation/widgets/onboarding_activity_page_body.dart';
+import 'package:nourish/generated/l10n.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 import '../../../../helpers/test_l10n.dart';
