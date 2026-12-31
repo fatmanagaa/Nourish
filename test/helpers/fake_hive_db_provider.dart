@@ -10,7 +10,7 @@ import 'package:nourish/core/data/dbo/profile_dbo.dart';
 import 'package:nourish/core/data/dbo/recipe_dbo.dart';
 import 'package:nourish/core/data/dbo/tracked_day_dbo.dart';
 import 'package:nourish/core/data/dbo/user_dbo.dart';
-import 'package:nourish/core/data/dbo/water_intake_dbo.dart';
+import 'package:nourish/features/home/data/dbo/water_intake_dbo.dart';
 import 'package:nourish/core/data/dbo/weight_log_dbo.dart';
 import 'package:nourish/core/utils/hive_db_provider.dart';
 

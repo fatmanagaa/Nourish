@@ -12,6 +12,12 @@ class _RecordingHomeBloc extends Fake implements HomeBloc {
   final List<int> addedMl = [];
 
   @override
+  HomeState get state => HomeInitial();
+
+  @override
+  Stream<HomeState> get stream => const Stream.empty();
+
+  @override
   Future<void> addWaterIntake(int amountMl) async => addedMl.add(amountMl);
 }
 

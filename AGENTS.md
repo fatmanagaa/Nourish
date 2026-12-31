@@ -4,7 +4,8 @@ Guidance for AI coding agents working in this repository. This is the **canonica
 
 ## Project Overview
 
-OpenNutriTracker is a Flutter mobile app (iOS/Android) for nutritional tracking. It uses Open Food Facts and a multi-source Supabase food backend (USDA FoodData Central, German BLS, and more — see the [OpenNutriTracker-Backend](https://github.com/simonoppowa/OpenNutriTracker-Backend) repo) as food databases, with all user data stored locally in an AES-encrypted Hive database.
+Nourish is a Flutter mobile app (iOS/Android) for nutritional tracking. It uses Open Food Facts and a multi-source Supabase food backend (USDA FoodData Central, German BLS, and more — see the [NourishBackend](https://github.com/simonoppowa/Nourish-Backend) repo) as food databases, with all user data stored locally in an AES-encrypted Hive database.
+Nourish is a Flutter mobile app (iOS/Android) for nutritional tracking. It uses Open Food Facts and a multi-source Supabase food backend (USDA FoodData Central, German BLS, and more — see the [NourishBackend](https://github.com/simonoppowa/Nourish-Backend) repo) as food databases, with all user data stored locally in an AES-encrypted Hive database.
 
 Flutter version: **3.44.6** (managed via FVM; see `.fvmrc`)
 
@@ -323,7 +324,7 @@ When adding a new `@HiveType`, assign a unique `typeId`. Check all existing DBOs
 | Open Food Facts  | `OFFDataSource`    | REST API — text search + barcode lookup                                             |
 | Supabase backend | `SpFoodDataSource` | Full-text search on `food_summary` + `food_translation` (multi-source: FDC, BLS, …) |
 
-The app makes no requests to USDA. `SearchProductsUseCase.searchFDCFoodByString` uses the **Supabase** source — "FDC" throughout the search stack names the data corpus, not the host. A direct `FDCDataSource` HTTP client existed but was never called from anywhere; it and its `FDC_API_KEY` were removed. The backend schema and import pipeline live in the [OpenNutriTracker-Backend](https://github.com/simonoppowa/OpenNutriTracker-Backend) repo; users choose which backend sources to search in Settings → Food databases (`SPConst.settingsSelectableFoodSources`).
+The app makes no requests to USDA. `SearchProductsUseCase.searchFDCFoodByString` uses the **Supabase** source — "FDC" throughout the search stack names the data corpus, not the host. A direct `FDCDataSource` HTTP client existed but was never called from anywhere; it and its `FDC_API_KEY` were removed. The backend schema and import pipeline live in the [Nourish-Backend](https://github.com/simonoppowa/Nourish-Backend) repo; users choose which backend sources to search in Settings → Food databases (`SPConst.settingsSelectableFoodSources`).
 
 ### Calorie and macro calculations
 

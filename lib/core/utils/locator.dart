@@ -14,7 +14,8 @@ import 'package:nourish/core/data/data_source/profile_data_source.dart';
 import 'package:nourish/core/data/data_source/tracked_day_data_source.dart';
 import 'package:nourish/core/data/data_source/user_activity_data_source.dart';
 import 'package:nourish/core/data/data_source/user_data_source.dart';
-import 'package:nourish/core/data/data_source/water_intake_data_source.dart';
+import 'package:nourish/features/home/data/data_source/data_source/water_intake_data_source.dart';
+import 'package:nourish/features/home/data/data_source/data_source_impl/water_intake_data_source_impl.dart';
 import 'package:nourish/core/data/data_source/weight_log_data_source.dart';
 import 'package:nourish/core/data/repository/config_repository.dart';
 import 'package:nourish/core/data/repository/custom_activity_template_repository.dart';
@@ -27,7 +28,8 @@ import 'package:nourish/core/data/repository/recipe_repository.dart';
 import 'package:nourish/core/data/repository/tracked_day_repository.dart';
 import 'package:nourish/core/data/repository/user_activity_repository.dart';
 import 'package:nourish/core/data/repository/user_repository.dart';
-import 'package:nourish/core/data/repository/water_intake_repository.dart';
+import 'package:nourish/features/home/domain/repository/water_intake_repository.dart';
+import 'package:nourish/features/home/data/repo_impl/water_intake_repository_impl.dart';
 import 'package:nourish/core/data/repository/weight_log_repository.dart';
 import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_custom_activity_template_usecase.dart';
@@ -35,7 +37,7 @@ import 'package:nourish/core/domain/usecase/add_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_user_activity_usercase.dart';
 import 'package:nourish/core/domain/usecase/add_user_usecase.dart';
-import 'package:nourish/core/domain/usecase/add_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/add_water_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_weight_log_usecase.dart';
 import 'package:nourish/core/domain/usecase/compute_recipe_nutrition_usecase.dart';
 import 'package:nourish/core/domain/usecase/create_profile_usecase.dart';
@@ -46,7 +48,7 @@ import 'package:nourish/core/domain/usecase/delete_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/delete_recipe_usecase.dart';
 import 'package:nourish/core/domain/usecase/merge_custom_meals_usecase.dart';
 import 'package:nourish/core/domain/usecase/delete_user_activity_usecase.dart';
-import 'package:nourish/core/domain/usecase/delete_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/delete_water_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/delete_weight_log_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_all_recipes_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
@@ -62,7 +64,7 @@ import 'package:nourish/core/domain/usecase/get_recipe_by_id_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_tracked_day_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_user_activity_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
-import 'package:nourish/core/domain/usecase/get_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/get_water_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_weight_log_usecase.dart';
 import 'package:nourish/core/domain/usecase/import_workouts_usecase.dart';
 import 'package:nourish/core/domain/usecase/log_user_activity_usecase.dart';
@@ -665,7 +667,7 @@ Future<void> initLocator() async {
     () => FavouriteMealRepository(locator(), locator(), locator()),
   );
   locator.registerLazySingleton<WaterIntakeRepository>(
-    () => WaterIntakeRepository(locator()),
+    () => WaterIntakeRepositoryImpl(locator()),
   );
   locator.registerLazySingleton<RecipeRepository>(
     () => RecipeRepository(locator()),
@@ -710,7 +712,7 @@ Future<void> initLocator() async {
     () => FavouriteMealDataSource(hiveDBProvider),
   );
   locator.registerLazySingleton<WaterIntakeDataSource>(
-    () => WaterIntakeDataSource(hiveDBProvider),
+    () => WaterIntakeDataSourceImpl(hiveDBProvider),
   );
   locator.registerLazySingleton(() => CustomMealDataSource(hiveDBProvider));
   locator.registerLazySingleton(() => RecipeDataSource(hiveDBProvider));

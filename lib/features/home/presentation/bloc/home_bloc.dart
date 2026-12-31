@@ -7,12 +7,12 @@ import 'package:nourish/core/domain/entity/config_entity.dart';
 import 'package:nourish/core/domain/entity/intake_entity.dart';
 import 'package:nourish/core/domain/entity/user_gender_entity.dart';
 import 'package:nourish/core/domain/entity/user_activity_entity.dart';
-import 'package:nourish/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/features/home/domain/entity/water_intake_entity.dart';
 import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
-import 'package:nourish/core/domain/usecase/add_water_intake_usecase.dart';
-import 'package:nourish/core/domain/usecase/delete_water_intake_usecase.dart';
-import 'package:nourish/core/domain/usecase/get_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/add_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/delete_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/get_water_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/delete_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/delete_user_activity_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
@@ -487,11 +487,14 @@ class HomeBloc extends Bloc<HomeEvent, HomeState> {
   /// value; persistence and recomputation flow back through the bloc.
   Future<void> addWaterIntake(int amountMl) async {
     if (amountMl <= 0) return;
+
+    final now = DateTime.now();
     final entry = WaterIntakeEntity(
-      id: 'water-${DateTime.now().microsecondsSinceEpoch}',
-      dateTime: DateTime.now(),
+      id: 'water-${now.microsecondsSinceEpoch}',
+      dateTime: now,
       amountMl: amountMl,
     );
+
     await _addWaterIntakeUsecase.addEntry(entry);
     add(const LoadItemsEvent());
   }
@@ -509,6 +512,12 @@ class HomeBloc extends Bloc<HomeEvent, HomeState> {
     await _deleteWaterIntakeUsecase.deleteEntry(entries.last.id);
     add(const LoadItemsEvent());
     return true;
+  }
+
+  /// Deletes a specific water intake entry by [id] and reloads the home state.
+  Future<void> deleteWaterIntake(String id) async {
+    await _deleteWaterIntakeUsecase.deleteEntry(id);
+    add(const LoadItemsEvent());
   }
 
   /// #139: tracked-day deltas (calories, macros) must land on the

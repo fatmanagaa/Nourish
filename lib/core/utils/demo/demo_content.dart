@@ -11,7 +11,7 @@ import 'package:nourish/core/domain/entity/intake_type_entity.dart';
 import 'package:nourish/core/domain/entity/physical_activity_entity.dart';
 import 'package:nourish/core/domain/entity/recipe_entity.dart';
 import 'package:nourish/core/domain/entity/recipe_ingredient_entity.dart';
-import 'package:nourish/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/features/home/domain/entity/water_intake_entity.dart';
 import 'package:nourish/core/domain/usecase/add_custom_activity_template_usecase.dart';
 import 'package:nourish/core/domain/usecase/save_recipe_usecase.dart';
 import 'package:nourish/core/utils/demo/unsplash_attribution.dart';

@@ -1227,6 +1227,7 @@
   "logWaterAmountLabel": "Add {amount} ml",
   "logWaterAmountLabelFlOz": "Add {amount} fl.oz",
   "logWaterDialogTitle": "Log water intake",
+  "logWaterNoEntries": "No water entries today",
   "logWaterNothingToUndoLabel": "Nothing to undo",
   "logWaterUndoLabel": "Undo last",
   "mlLabel": "ml",
