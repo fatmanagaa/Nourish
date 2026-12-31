@@ -1,5 +1,5 @@
-import 'package:nourish/core/data/repository/water_intake_repository.dart';
-import 'package:nourish/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/features/home/domain/repository/water_intake_repository.dart';
+import 'package:nourish/features/home/domain/entity/water_intake_entity.dart';
 import 'package:nourish/core/utils/calc/day_boundary_calc.dart';
 
 /// Reads water intake entries grouped by the configured logical day so the

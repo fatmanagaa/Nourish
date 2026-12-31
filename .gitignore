@@ -15,6 +15,7 @@ migrate_working_dir/
 fastlane/
 justfile/
 shell.nix/
+solid_checklist.md/
 
 
 # IntelliJ related

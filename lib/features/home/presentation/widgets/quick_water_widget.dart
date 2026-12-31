@@ -37,7 +37,8 @@ class QuickWaterWidget extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
 
     return Semantics(
-      identifier: 'home-water-chip',
+      identifier: 'home-water-add-icon',
+      label:'Add Water',
       child: Material(
         color: Colors.transparent,
         borderRadius: Dimens.borderRadiusM,
@@ -68,7 +69,7 @@ class QuickWaterWidget extends StatelessWidget {
                 ),
                 const SizedBox(width: Dimens.spacing4),
                 Semantics(
-                  identifier: 'home-water-edit',
+                  identifier: 'home-water-add',
                   container: true,
                   child: Icon(Icons.add_rounded, size: 18, color: accent),
                 ),

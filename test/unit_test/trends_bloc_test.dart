@@ -7,7 +7,7 @@ import 'package:nourish/core/domain/entity/user_entity.dart';
 import 'package:nourish/core/domain/entity/user_gender_entity.dart';
 import 'package:nourish/core/domain/entity/user_pal_entity.dart';
 import 'package:nourish/core/domain/entity/user_weight_goal_entity.dart';
-import 'package:nourish/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/features/home/domain/entity/water_intake_entity.dart';
 import 'package:nourish/core/domain/entity/weight_log_entity.dart';
 import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_tracked_day_usecase.dart';

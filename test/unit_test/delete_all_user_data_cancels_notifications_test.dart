@@ -15,7 +15,7 @@ import 'package:nourish/core/data/dbo/user_dbo.dart';
 import 'package:nourish/core/data/dbo/user_gender_dbo.dart';
 import 'package:nourish/core/data/dbo/user_pal_dbo.dart';
 import 'package:nourish/core/data/dbo/user_weight_goal_dbo.dart';
-import 'package:nourish/core/data/dbo/water_intake_dbo.dart';
+import 'package:nourish/features/home/data/dbo/water_intake_dbo.dart';
 import 'package:nourish/core/data/dbo/weight_log_dbo.dart';
 import 'package:nourish/core/data/repository/config_repository.dart';
 import 'package:nourish/core/domain/usecase/delete_all_user_data_usecase.dart';

@@ -803,7 +803,7 @@ In-repo files cited:
 [`lib/core/domain/usecase/delete_all_user_data_usecase.dart`](../lib/core/domain/usecase/delete_all_user_data_usecase.dart) ·
 [`lib/core/data/dbo/meal_dbo.dart`](../lib/core/data/dbo/meal_dbo.dart) ·
 [`lib/core/data/data_source/health/health_package_service.dart`](../lib/core/data/data_source/health/health_package_service.dart) ·
-[`lib/core/data/data_source/water_intake_data_source.dart`](../lib/core/data/data_source/water_intake_data_source.dart) ·
+[`lib/core/data/data_source/water_intake_data_source.dart`](../lib/features/home/data/data_source/data_source/water_intake_data_source.dart) ·
 [`lib/features/add_meal/data/data_sources/off_data_source.dart`](../lib/features/add_meal/data/data_sources/off_data_source.dart) ·
 [`lib/features/add_meal/data/data_sources/sp_food_data_source.dart`](../lib/features/add_meal/data/data_sources/sp_food_data_source.dart) ·
 [`android/app/src/main/AndroidManifest.xml`](../android/app/src/main/AndroidManifest.xml) ·

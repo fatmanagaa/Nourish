@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:nourish/features/home/domain/entity/water_intake_entity.dart';
 import 'package:nourish/core/styles/dimens.dart';
 import 'package:nourish/core/utils/calc/unit_calc.dart';
 import 'package:nourish/core/utils/locator.dart';
 import 'package:nourish/features/home/presentation/bloc/home_bloc.dart';
+import 'package:nourish/features/home/presentation/widgets/water_entry_tile.dart';
 import 'package:nourish/generated/l10n.dart';
 
 /// #32: simple "how much did you just drink?" dialog. A slider feels
@@ -58,6 +61,7 @@ class _LogWaterDialogState extends State<LogWaterDialog> {
           const SizedBox(width: 8),
           Semantics(
             identifier: 'log-water-reset',
+            label: 'Reset water amount',
             container: true,
             child: TextButton(
               onPressed: _selected == 0
@@ -68,56 +72,108 @@ class _LogWaterDialogState extends State<LogWaterDialog> {
           ),
         ],
       ),
-      content: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            widget.usesImperialUnits
-                ? s.logWaterAmountLabelFlOz(_selected.round())
-                : s.logWaterAmountLabel(_selected.round()),
-            textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                  color: Theme.of(context).colorScheme.primary,
-                  fontWeight: FontWeight.w800,
-                ),
-          ),
-          const SizedBox(height: 8),
-          Semantics(
-            identifier: 'log-water-slider',
-            child: Slider(
-              value: _selected,
-              min: 0,
-              max: widget.usesImperialUnits
-                  ? LogWaterDialog.sliderMaxFlOz.toDouble()
-                  : LogWaterDialog.sliderMaxMl.toDouble(),
-              divisions: widget.usesImperialUnits
-                  ? LogWaterDialog.sliderMaxFlOz
-                  : LogWaterDialog.sliderDivisions,
-              label: widget.usesImperialUnits
-                  ? '${_selected.round()} ${s.flOzUnit}'
-                  : '${_selected.round()} ${s.mlLabel}',
-              onChanged: (value) {
-                setState(() => _selected = value);
-              },
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              widget.usesImperialUnits
+                  ? s.logWaterAmountLabelFlOz(_selected.round())
+                  : s.logWaterAmountLabel(_selected.round()),
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                    color: Theme.of(context).colorScheme.primary,
+                    fontWeight: FontWeight.w800,
+                  ),
             ),
-          ),
-          Align(
-            alignment: Alignment.centerRight,
-            child: Semantics(
-              identifier: 'log-water-undo',
-              child: TextButton.icon(
-                icon: const Icon(Icons.undo_rounded),
-                label: Text(s.logWaterUndoLabel),
-                onPressed: _onUndoPressed,
+            const SizedBox(height: 8),
+            Semantics(
+              identifier: 'log-water-slider',
+              label: widget.usesImperialUnits
+                  ? s.logWaterAmountLabelFlOz(_selected.round())
+                  : s.logWaterAmountLabel(_selected.round()),
+              child: Slider(
+                value: _selected,
+                min: 0,
+                max: widget.usesImperialUnits
+                    ? LogWaterDialog.sliderMaxFlOz.toDouble()
+                    : LogWaterDialog.sliderMaxMl.toDouble(),
+                divisions: widget.usesImperialUnits
+                    ? LogWaterDialog.sliderMaxFlOz
+                    : LogWaterDialog.sliderDivisions,
+                label: widget.usesImperialUnits
+                    ? '${_selected.round()} ${s.flOzUnit}'
+                    : '${_selected.round()} ${s.mlLabel}',
+                onChanged: (value) {
+                  setState(() => _selected = value);
+                },
               ),
             ),
-          ),
-        ],
+            Align(
+              alignment: Alignment.centerRight,
+              child: Semantics(
+                identifier: 'log-water-undo',
+                label: 'Undo last water intake',
+                child: TextButton.icon(
+                  icon: const Icon(Icons.undo_rounded),
+                  label: Text(s.logWaterUndoLabel),
+                  onPressed: _onUndoPressed,
+                ),
+              ),
+            ),
+            const Divider(height: 24),
+            BlocBuilder<HomeBloc, HomeState>(
+              bloc: locator<HomeBloc>(),
+              buildWhen: (previous, current) => current is HomeLoadedState,
+              builder: (context, state) {
+                final waterIntakes = state is HomeLoadedState
+                    ? state.waterIntakes
+                    : (locator<HomeBloc>().state is HomeLoadedState
+                        ? (locator<HomeBloc>().state as HomeLoadedState).waterIntakes
+                        : const <WaterIntakeEntity>[]);
+
+                if (waterIntakes.isEmpty) {
+                  return Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 12.0),
+                    child: Text(
+                      s.logWaterNoEntries,
+                      textAlign: TextAlign.center,
+                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                            color: Theme.of(context).colorScheme.onSurfaceVariant,
+                          ),
+                    ),
+                  );
+                }
+
+                final sortedEntries = List<WaterIntakeEntity>.from(waterIntakes)
+                  ..sort((a, b) => b.dateTime.compareTo(a.dateTime));
+
+                return Semantics(
+                  identifier: 'log-water-entries-list',
+                  child: Column(
+                    children: [
+                      for (int i = 0; i < sortedEntries.length; i++) ...[
+                        if (i > 0) const Divider(height: 1),
+                        WaterEntryTile(
+                          entry: sortedEntries[i],
+                          usesImperialUnits: widget.usesImperialUnits,
+                          onDelete: () =>
+                              locator<HomeBloc>().deleteWaterIntake(sortedEntries[i].id),
+                        ),
+                      ],
+                    ],
+                  ),
+                );
+              },
+            ),
+          ],
+        ),
       ),
       actions: [
         Semantics(
           identifier: 'log-water-cancel',
+          label: 'Cancel water log',
           child: TextButton(
             onPressed: () => Navigator.of(context).pop(),
             child: Text(s.dialogCancelLabel),
@@ -125,6 +181,7 @@ class _LogWaterDialogState extends State<LogWaterDialog> {
         ),
         Semantics(
           identifier: 'log-water-save',
+          label: 'Save water log',
           child: FilledButton(
             onPressed: _onSavePressed,
             child: Text(s.dialogOKLabel),

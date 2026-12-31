@@ -14,7 +14,8 @@ import 'package:nourish/core/data/data_source/profile_data_source.dart';
 import 'package:nourish/core/data/data_source/tracked_day_data_source.dart';
 import 'package:nourish/core/data/data_source/user_activity_data_source.dart';
 import 'package:nourish/core/data/data_source/user_data_source.dart';
-import 'package:nourish/core/data/data_source/water_intake_data_source.dart';
+import 'package:nourish/features/home/data/data_source/data_source/water_intake_data_source.dart';
+import 'package:nourish/features/home/data/data_source/data_source_impl/water_intake_data_source_impl.dart';
 import 'package:nourish/core/data/data_source/weight_log_data_source.dart';
 import 'package:nourish/core/data/repository/config_repository.dart';
 import 'package:nourish/core/data/repository/custom_activity_template_repository.dart';
@@ -27,7 +28,8 @@ import 'package:nourish/core/data/repository/recipe_repository.dart';
 import 'package:nourish/core/data/repository/tracked_day_repository.dart';
 import 'package:nourish/core/data/repository/user_activity_repository.dart';
 import 'package:nourish/core/data/repository/user_repository.dart';
-import 'package:nourish/core/data/repository/water_intake_repository.dart';
+import 'package:nourish/features/home/domain/repository/water_intake_repository.dart';
+import 'package:nourish/features/home/data/repo_impl/water_intake_repository_impl.dart';
 import 'package:nourish/core/data/repository/weight_log_repository.dart';
 import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_custom_activity_template_usecase.dart';
@@ -665,7 +667,7 @@ Future<void> initLocator() async {
     () => FavouriteMealRepository(locator(), locator(), locator()),
   );
   locator.registerLazySingleton<WaterIntakeRepository>(
-    () => WaterIntakeRepository(locator()),
+    () => WaterIntakeRepositoryImpl(locator()),
   );
   locator.registerLazySingleton<RecipeRepository>(
     () => RecipeRepository(locator()),
@@ -710,7 +712,7 @@ Future<void> initLocator() async {
     () => FavouriteMealDataSource(hiveDBProvider),
   );
   locator.registerLazySingleton<WaterIntakeDataSource>(
-    () => WaterIntakeDataSource(hiveDBProvider),
+    () => WaterIntakeDataSourceImpl(hiveDBProvider),
   );
   locator.registerLazySingleton(() => CustomMealDataSource(hiveDBProvider));
   locator.registerLazySingleton(() => RecipeDataSource(hiveDBProvider));

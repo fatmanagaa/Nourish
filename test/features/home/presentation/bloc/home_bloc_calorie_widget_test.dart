@@ -9,7 +9,7 @@ import 'package:nourish/core/data/repository/config_repository.dart';
 import 'package:nourish/core/domain/entity/intake_entity.dart';
 import 'package:nourish/core/domain/entity/user_activity_entity.dart';
 import 'package:nourish/core/domain/entity/user_entity.dart';
-import 'package:nourish/core/domain/entity/water_intake_entity.dart';
+import 'package:nourish/features/home/domain/entity/water_intake_entity.dart';
 import 'package:nourish/core/domain/usecase/add_config_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_tracked_day_usecase.dart';
 import 'package:nourish/core/domain/usecase/add_water_intake_usecase.dart';

@@ -1,6 +1,7 @@
-package com.opennutritracker.ont.opennutritracker
+package com.nourish.app
 
 import android.app.AlarmManager
+import com.nourish.app.R
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
