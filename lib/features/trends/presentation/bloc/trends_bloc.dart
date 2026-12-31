@@ -6,7 +6,7 @@ import 'package:nourish/core/domain/entity/weight_log_entity.dart';
 import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_tracked_day_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
-import 'package:nourish/core/domain/usecase/get_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/get_water_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_weight_log_usecase.dart';
 import 'package:nourish/core/utils/calc/calendar_day_calc.dart';
 

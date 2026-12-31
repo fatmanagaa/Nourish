@@ -6,7 +6,7 @@ import 'package:nourish/core/domain/entity/body_weight_unit_entity.dart';
 import 'package:nourish/core/domain/usecase/get_config_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_tracked_day_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_user_usecase.dart';
-import 'package:nourish/core/domain/usecase/get_water_intake_usecase.dart';
+import 'package:nourish/features/home/domain/usecase/get_water_intake_usecase.dart';
 import 'package:nourish/core/domain/usecase/get_weight_log_usecase.dart';
 import 'package:nourish/core/utils/calc/unit_calc.dart';
 import 'package:nourish/core/utils/energy_unit_provider.dart';
